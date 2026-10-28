@@ -54,6 +54,6 @@ Aapka `nextsem.online` jahan par bhi registered/managed hai (Cloudflare, GoDaddy
 Whenever you want to push updates to `cs.nextsem.online`:
 
 ```bash
-cd "c:\Users\Manoj\Nextsem Repositories\CS-Guide"
+cd "c:\Users\Manoj\nextsemorg\CS-Guide"
 npm run deploy:prod
 ```
