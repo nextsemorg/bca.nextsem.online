@@ -179,7 +179,7 @@ export default function RootLayout({
 
                   <SearchWidget />
                   <BottomNavigation />
-                  <GoogleOneTapPrompt />
+                  {/* GoogleOneTapPrompt removed to avoid unwanted popups */}
                 </CrossDeviceSyncProvider>
               </StudentProgressProvider>
             </GamificationProvider>
