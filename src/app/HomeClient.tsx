@@ -31,12 +31,27 @@ interface CatalogItem {
 export default function HomeClient() {
   const [selectedSemIndex, setSelectedSemIndex] = useState<number>(0);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [openFolders, setOpenFolders] = useState<Record<string, boolean>>({});
+  // Default only open: 1st Subject and its 1st Block (showing its units directly)
+  const initialOpenFolders = useMemo(() => {
+    const sem = (bcaPdfCatalog as CatalogItem[])[0];
+    const initialMap: Record<string, boolean> = {};
+    if (sem && sem.children && sem.children.length > 0) {
+      const firstSubject = sem.children[0];
+      initialMap[firstSubject.path] = true;
+      if (firstSubject.children && firstSubject.children.length > 0) {
+        const firstBlock = firstSubject.children[0];
+        initialMap[firstBlock.path] = true;
+      }
+    }
+    return initialMap;
+  }, []);
+
+  const [openFolders, setOpenFolders] = useState<Record<string, boolean>>(initialOpenFolders);
 
   const toggleFolder = (folderPath: string) => {
     setOpenFolders(prev => ({
       ...prev,
-      [folderPath]: !prev[folderPath]
+      [folderPath]: !(prev[folderPath] ?? false)
     }));
   };
 
@@ -80,7 +95,7 @@ export default function HomeClient() {
   // Recursive renderer for Directory and Files
   const renderItem = (item: CatalogItem, depth: number = 0) => {
     if (item.type === 'dir') {
-      const isOpen = openFolders[item.path] ?? (depth <= 1);
+      const isOpen = openFolders[item.path] ?? false;
       const pdfCount = countPdfs(item);
 
       return (
