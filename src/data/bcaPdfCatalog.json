@@ -1,0 +1,2595 @@
+[
+  {
+    "type": "dir",
+    "name": "1st Semester",
+    "path": "1st Semester",
+    "children": [
+      {
+        "type": "dir",
+        "name": "BCS-011 Computer Basics and PC Software",
+        "path": "1st Semester/BCS-011 Computer Basics and PC Software",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block 1 Basics of Computer Hardware",
+            "path": "1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/UNIT 1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/UNIT 2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/UNIT 3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/UNIT 4.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/UNIT 5.pdf",
+                "sizeMb": "1.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 2 Basics of Computer Software",
+            "path": "1st Semester/BCS-011 Computer Basics and PC Software/Block 2 Basics of Computer Software",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT- 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 2 Basics of Computer Software/UNIT- 1.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "UNIT- 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 2 Basics of Computer Software/UNIT- 4.pdf",
+                "sizeMb": "1.9"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 2 Basics of Computer Software/UNIT-2.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 2 Basics of Computer Software/UNIT-3.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 3 Internet Technologies",
+            "path": "1st Semester/BCS-011 Computer Basics and PC Software/Block 3 Internet Technologies",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT - 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 3 Internet Technologies/UNIT - 1.pdf",
+                "sizeMb": "0.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT - 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 3 Internet Technologies/UNIT - 2.pdf",
+                "sizeMb": "1.2"
+              },
+              {
+                "type": "file",
+                "name": "UNIT - 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-011 Computer Basics and PC Software/Block 3 Internet Technologies/UNIT - 3.pdf",
+                "sizeMb": "1.7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-012 Basic Mathematics",
+        "path": "1st Semester/BCS-012 Basic Mathematics",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Algebra I",
+            "path": "1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I/UNIT 1.pdf",
+                "sizeMb": "1.7"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 1_onenote_may_2026.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I/UNIT 1_onenote_may_2026.pdf",
+                "sizeMb": "3.0"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I/UNIT 2.pdf",
+                "sizeMb": "2.0"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I/UNIT 3.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-1 Algebra I/UNIT 4.pdf",
+                "sizeMb": "0.6"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Algebra II",
+            "path": "1st Semester/BCS-012 Basic Mathematics/Block-2 Algebra II",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-2 Algebra II/UNIT 1.pdf",
+                "sizeMb": "1.4"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-2 Algebra II/UNIT 2.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-2 Algebra II/UNIT 3.pdf",
+                "sizeMb": "2.9"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-2 Algebra II/UNIT 4.pdf",
+                "sizeMb": "1.0"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Calculus",
+            "path": "1st Semester/BCS-012 Basic Mathematics/Block-3 Calculus",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-3 Calculus/UNIT 1.pdf",
+                "sizeMb": "3.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-3 Calculus/UNIT 2.pdf",
+                "sizeMb": "1.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-3 Calculus/UNIT 3.pdf",
+                "sizeMb": "2.6"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-3 Calculus/UNIT 4.pdf",
+                "sizeMb": "1.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Vectors and Three Dimensional Geometry",
+            "path": "1st Semester/BCS-012 Basic Mathematics/Block-4 Vectors and Three Dimensional Geometry",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-4 Vectors and Three Dimensional Geometry/UNIT 1.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-4 Vectors and Three Dimensional Geometry/UNIT 2.pdf",
+                "sizeMb": "1.9"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-4 Vectors and Three Dimensional Geometry/UNIT 3.pdf",
+                "sizeMb": "1.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Basic Mathematics/Block-4 Vectors and Three Dimensional Geometry/UNIT 4.pdf",
+                "sizeMb": "0.5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-012 Mathematics",
+        "path": "1st Semester/BCS-012 Mathematics",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Algebra-I",
+            "path": "1st Semester/BCS-012 Mathematics/Block-1 Algebra-I",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-1 Algebra-I/Unit-1.pdf",
+                "sizeMb": "1.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-1 Algebra-I/Unit-2.pdf",
+                "sizeMb": "2.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-1 Algebra-I/Unit-3.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-1 Algebra-I/Unit-4.pdf",
+                "sizeMb": "0.8"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Algebra-II",
+            "path": "1st Semester/BCS-012 Mathematics/Block-2 Algebra-II",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-2 Algebra-II/Unit-1.pdf",
+                "sizeMb": "1.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-2 Algebra-II/Unit-2.pdf",
+                "sizeMb": "1.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-2 Algebra-II/Unit-3.pdf",
+                "sizeMb": "3.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-2 Algebra-II/Unit-4.pdf",
+                "sizeMb": "1.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Calculus",
+            "path": "1st Semester/BCS-012 Mathematics/Block-3 Calculus",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-3 Calculus/Unit-1.pdf",
+                "sizeMb": "3.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-3 Calculus/Unit-2.pdf",
+                "sizeMb": "1.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-3 Calculus/Unit-3.pdf",
+                "sizeMb": "2.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-3 Calculus/Unit-4.pdf",
+                "sizeMb": "1.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Vectors and Three-Dimensional Geometry",
+            "path": "1st Semester/BCS-012 Mathematics/Block-4 Vectors and Three-Dimensional Geometry",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-4 Vectors and Three-Dimensional Geometry/Unit-1.pdf",
+                "sizeMb": "1.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-4 Vectors and Three-Dimensional Geometry/Unit-2.pdf",
+                "sizeMb": "2.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-4 Vectors and Three-Dimensional Geometry/Unit-3.pdf",
+                "sizeMb": "1.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-012 Mathematics/Block-4 Vectors and Three-Dimensional Geometry/Unit-4.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-111 Computer Basics and PC Software",
+        "path": "1st Semester/BCS-111 Computer Basics and PC Software",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block 1 Basics of Computer Hardware",
+            "path": "1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/Unit-1.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/Unit-3.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/Unit-4.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 1 Basics of Computer Hardware/Unit-5.pdf",
+                "sizeMb": "1.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 2 Basics of Computer Software",
+            "path": "1st Semester/BCS-111 Computer Basics and PC Software/Block 2 Basics of Computer Software",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 2 Basics of Computer Software/Unit-1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 2 Basics of Computer Software/Unit-2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 2 Basics of Computer Software/Unit-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 2 Basics of Computer Software/Unit-4.pdf",
+                "sizeMb": "2.1"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 3 Internet Technologies",
+            "path": "1st Semester/BCS-111 Computer Basics and PC Software/Block 3 Internet Technologies",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 3 Internet Technologies/Unit-1.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 3 Internet Technologies/Unit-2.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCS-111 Computer Basics and PC Software/Block 3 Internet Technologies/Unit-3.pdf",
+                "sizeMb": "1.9"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-013 Computer Basics and PC Software Lab",
+        "path": "1st Semester/BCSL-013 Computer Basics and PC Software Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Lab Course",
+            "path": "1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT 1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 1.pdf",
+                "sizeMb": "1.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 2.pdf",
+                "sizeMb": "0.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 3.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 4.pdf",
+                "sizeMb": "2.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 5.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "UNIT 6.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/UNIT 6.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-1.pdf",
+                "sizeMb": "2.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-2.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-3.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-4.pdf",
+                "sizeMb": "3.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-5.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-6.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BCSL-013 Computer Basics and PC Software Lab/Block-1 Lab Course/Unit-6.pdf",
+                "sizeMb": "1.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BEGLA-136 English at the Workplace",
+        "path": "1st Semester/BEGLA-136 English at the Workplace",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Exploring the Job Market",
+            "path": "1st Semester/BEGLA-136 English at the Workplace/Block-1 Exploring the Job Market",
+            "children": [
+              {
+                "type": "file",
+                "name": "B-1U-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-1 Exploring the Job Market/B-1U-1.pdf",
+                "sizeMb": "1.4"
+              },
+              {
+                "type": "file",
+                "name": "B-1U-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-1 Exploring the Job Market/B-1U-2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-1U-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-1 Exploring the Job Market/B-1U-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-1U-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-1 Exploring the Job Market/B-1U-4.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Preparing for Job Interviews",
+            "path": "1st Semester/BEGLA-136 English at the Workplace/Block-2 Preparing for Job Interviews",
+            "children": [
+              {
+                "type": "file",
+                "name": "B-2U-5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-2 Preparing for Job Interviews/B-2U-5.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "B-2U-6.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-2 Preparing for Job Interviews/B-2U-6.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-2U-7.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-2 Preparing for Job Interviews/B-2U-7.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "B-2U-8.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-2 Preparing for Job Interviews/B-2U-8.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Skills for the Workplace-I",
+            "path": "1st Semester/BEGLA-136 English at the Workplace/Block-3 Skills for the Workplace-I",
+            "children": [
+              {
+                "type": "file",
+                "name": "B-3U-10.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-3 Skills for the Workplace-I/B-3U-10.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-3U-11.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-3 Skills for the Workplace-I/B-3U-11.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-3U-12.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-3 Skills for the Workplace-I/B-3U-12.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-3U-9.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-3 Skills for the Workplace-I/B-3U-9.pdf",
+                "sizeMb": "0.6"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Skills for the Workplace-II",
+            "path": "1st Semester/BEGLA-136 English at the Workplace/Block-4 Skills for the Workplace-II",
+            "children": [
+              {
+                "type": "file",
+                "name": "B-4U-13.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-4 Skills for the Workplace-II/B-4U-13.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "B-4U-14.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-4 Skills for the Workplace-II/B-4U-14.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-4U-15.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-4 Skills for the Workplace-II/B-4U-15.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "B-4U-16.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEGLA-136 English at the Workplace/Block-4 Skills for the Workplace-II/B-4U-16.pdf",
+                "sizeMb": "1.4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BEVAE-181 Environmental Studies",
+        "path": "1st Semester/BEVAE-181 Environmental Studies",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 An Introduction to Environment and Environmental Studies",
+            "path": "1st Semester/BEVAE-181 Environmental Studies/Block-1 An Introduction to Environment and Environmental Studies",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-1 An Introduction to Environment and Environmental Studies/Unit1.pdf",
+                "sizeMb": "2.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-1 An Introduction to Environment and Environmental Studies/Unit3.pdf",
+                "sizeMb": "1.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Natural Resources",
+            "path": "1st Semester/BEVAE-181 Environmental Studies/Block-2 Natural Resources",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-2 Natural Resources/Unit4.pdf",
+                "sizeMb": "3.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-2 Natural Resources/Unit5.pdf",
+                "sizeMb": "1.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit6.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-2 Natural Resources/Unit6.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit7.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-2 Natural Resources/Unit7.pdf",
+                "sizeMb": "2.5"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Environmental Issues and Concerns",
+            "path": "1st Semester/BEVAE-181 Environmental Studies/Block-3 Environmental Issues and Concerns",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit10.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-3 Environmental Issues and Concerns/Unit10.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit11.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-3 Environmental Issues and Concerns/Unit11.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit8.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-3 Environmental Issues and Concerns/Unit8.pdf",
+                "sizeMb": "1.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit9.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-3 Environmental Issues and Concerns/Unit9.pdf",
+                "sizeMb": "2.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Protecting Our Environment- Policies and Practices",
+            "path": "1st Semester/BEVAE-181 Environmental Studies/Block-4 Protecting Our Environment- Policies and Practices",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit12.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-4 Protecting Our Environment- Policies and Practices/Unit12.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit13.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-4 Protecting Our Environment- Policies and Practices/Unit13.pdf",
+                "sizeMb": "1.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit14.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/BEVAE-181 Environmental Studies/Block-4 Protecting Our Environment- Policies and Practices/Unit14.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "FEG-02 Foundation course in English-2",
+        "path": "1st Semester/FEG-02 Foundation course in English-2",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 English II Part 1",
+            "path": "1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-2.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-3.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-4.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-5.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-6.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-1 English II Part 1/Unit-6.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 English II Part 2",
+            "path": "1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-10.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-10.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-11.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-11.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-12.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-12.pdf",
+                "sizeMb": "0.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-7.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-7.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-8.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-8.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-9.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-2 English II Part 2/Unit-9.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 English II Part 3",
+            "path": "1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-13.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-13.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-14.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-14.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-15.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-15.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-16.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-16.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-17.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-17.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-18.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-3 English II Part 3/Unit-18.pdf",
+                "sizeMb": "0.9"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 English II Part 4",
+            "path": "1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-19.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-19.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-20.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-20.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-21.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-21.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-22.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-22.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-23.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-23.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-24.pdf",
+                "path": "/BCA_NEW_Books/1st Semester/FEG-02 Foundation course in English-2/Block-4 English II Part 4/Unit-24.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "2nd Semester",
+    "path": "2nd Semester",
+    "children": [
+      {
+        "type": "dir",
+        "name": "BCSL-021 C Language Programming Lab",
+        "path": "2nd Semester/BCSL-021 C Language Programming Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Course",
+            "path": "2nd Semester/BCSL-021 C Language Programming Lab/Lab Course",
+            "children": [
+              {
+                "type": "file",
+                "name": "Section-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/BCSL-021 C Language Programming Lab/Lab Course/Section-1.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-022-Assembly Language Programming Lab",
+        "path": "2nd Semester/BCSL-022-Assembly Language Programming Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Course",
+            "path": "2nd Semester/BCSL-022-Assembly Language Programming Lab/Lab Course",
+            "children": [
+              {
+                "type": "file",
+                "name": "SECTION-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/BCSL-022-Assembly Language Programming Lab/Lab Course/SECTION-1.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "SECTION-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/BCSL-022-Assembly Language Programming Lab/Lab Course/SECTION-2.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-011 Problem Solving and Programming",
+        "path": "2nd Semester/MCS-011 Problem Solving and Programming",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 An Introduction to C",
+            "path": "2nd Semester/MCS-011 Problem Solving and Programming/Block-1 An Introduction to C",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-1 An Introduction to C/Unit-1.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-1 An Introduction to C/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-1 An Introduction to C/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-1 An Introduction to C/Unit-4.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Control Statements Arrays and Functions",
+            "path": "2nd Semester/MCS-011 Problem Solving and Programming/Block-2 Control Statements Arrays and Functions",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit - 5.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-2 Control Statements Arrays and Functions/Unit - 5.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 6.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-2 Control Statements Arrays and Functions/Unit - 6.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 7.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-2 Control Statements Arrays and Functions/Unit - 7.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 8.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-2 Control Statements Arrays and Functions/Unit - 8.pdf",
+                "sizeMb": "0.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Structures Pointers and File Handling",
+            "path": "2nd Semester/MCS-011 Problem Solving and Programming/Block-3 Structures Pointers and File Handling",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit - 10.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-3 Structures Pointers and File Handling/Unit - 10.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 11.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-3 Structures Pointers and File Handling/Unit - 11.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 12.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-3 Structures Pointers and File Handling/Unit - 12.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit- 9.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-011 Problem Solving and Programming/Block-3 Structures Pointers and File Handling/Unit- 9.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-012 Computer Organisation and Assembly Language Programming",
+        "path": "2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Introduction to Digital Circuits",
+            "path": "2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-1 Introduction to Digital Circuits",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-1 Introduction to Digital Circuits/Unit-1.pdf",
+                "sizeMb": "2.3"
+              },
+              {
+                "type": "file",
+                "name": "unit-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-1 Introduction to Digital Circuits/unit-2.pdf",
+                "sizeMb": "3.6"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-1 Introduction to Digital Circuits/UNIT-3.pdf",
+                "sizeMb": "3.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-1 Introduction to Digital Circuits/UNIT-4.pdf",
+                "sizeMb": "2.5"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Basic Computor Organisation",
+            "path": "2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-2 Basic Computor Organisation",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-2 Basic Computor Organisation/UNIT-1.pdf",
+                "sizeMb": "6.8"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-2 Basic Computor Organisation/UNIT-2.pdf",
+                "sizeMb": "4.1"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-2 Basic Computor Organisation/UNIT-3.pdf",
+                "sizeMb": "3.2"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-2 Basic Computor Organisation/UNIT-4.pdf",
+                "sizeMb": "1.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 The Central Processing Unit",
+            "path": "2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit/UNIT-1.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit/UNIT-2.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit/UNIT-3.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit/UNIT-4.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-5.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-3 The Central Processing Unit/UNIT-5.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Assembly language Programing",
+            "path": "2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-4 Assembly language Programing",
+            "children": [
+              {
+                "type": "file",
+                "name": "UNIT-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-4 Assembly language Programing/UNIT-1.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-4 Assembly language Programing/UNIT-2.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-4 Assembly language Programing/UNIT-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-012 Computer Organisation and Assembly Language Programming/Block-4 Assembly language Programing/UNIT-4.pdf",
+                "sizeMb": "0.5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-013 Discrete Mathematics",
+        "path": "2nd Semester/MCS-013 Discrete Mathematics",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Elementary Logic",
+            "path": "2nd Semester/MCS-013 Discrete Mathematics/Block-1 Elementary Logic",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit - 1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-1 Elementary Logic/Unit - 1.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-1 Elementary Logic/Unit - 2.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit - 3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-1 Elementary Logic/Unit - 3.pdf",
+                "sizeMb": "0.9"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Basic Combinatorics",
+            "path": "2nd Semester/MCS-013 Discrete Mathematics/Block-2 Basic Combinatorics",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit - 4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-2 Basic Combinatorics/Unit - 4.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit 2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-2 Basic Combinatorics/Unit 2.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-2 Basic Combinatorics/UNIT-1.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "UNIT-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-013 Discrete Mathematics/Block-2 Basic Combinatorics/UNIT-3.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-015 Communication Skills",
+        "path": "2nd Semester/MCS-015 Communication Skills",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Skills Needed at the Work Place I",
+            "path": "2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I/Unit-1.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I/Unit-2.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I/Unit-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I/Unit-4.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-1 Skills Needed at the Work Place I/Unit-5.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Skills Needed at the Work Place II",
+            "path": "2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-10.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II/Unit-10.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-6.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II/Unit-6.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-7.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II/Unit-7.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-8.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II/Unit-8.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-9.pdf",
+                "path": "/BCA_NEW_Books/2nd Semester/MCS-015 Communication Skills/Block-2 Skills Needed at the Work Place II/Unit-9.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "3rd Semester",
+    "path": "3rd Semester",
+    "children": [
+      {
+        "type": "dir",
+        "name": "BCS-031 Programming in C++",
+        "path": "3rd Semester/BCS-031 Programming in C++",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block 1 Basics of Object Oriented Programming & C++",
+            "path": "3rd Semester/BCS-031 Programming in C++/Block 1 Basics of Object Oriented Programming & C++",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit- 4.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 1 Basics of Object Oriented Programming & C++/Unit- 4.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 1 Basics of Object Oriented Programming & C++/Unit-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 1 Basics of Object Oriented Programming & C++/Unit-2.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 1 Basics of Object Oriented Programming & C++/Unit-3.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 2 Inheritance and Polymorphism in C++",
+            "path": "3rd Semester/BCS-031 Programming in C++/Block 2 Inheritance and Polymorphism in C++",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 2 Inheritance and Polymorphism in C++/Unit-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 2 Inheritance and Polymorphism in C++/Unit-2.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 2 Inheritance and Polymorphism in C++/Unit-3.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block 3 Advanced Features of C++",
+            "path": "3rd Semester/BCS-031 Programming in C++/Block 3 Advanced Features of C++",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 3 Advanced Features of C++/Unit-1.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 3 Advanced Features of C++/Unit-2.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 3 Advanced Features of C++/Unit-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCS-031 Programming in C++/Block 3 Advanced Features of C++/Unit-4.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-032 C++ Programming Lab",
+        "path": "3rd Semester/BCSL-032 C++ Programming Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Manual",
+            "path": "3rd Semester/BCSL-032 C++ Programming Lab/Lab Manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "SECTION1 C++ Lab.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCSL-032 C++ Programming Lab/Lab Manual/SECTION1 C++ Lab.pdf",
+                "sizeMb": "0.8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-033 Data and File Structures Lab",
+        "path": "3rd Semester/BCSL-033 Data and File Structures Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Manual",
+            "path": "3rd Semester/BCSL-033 Data and File Structures Lab/Lab Manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "Section-1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCSL-033 Data and File Structures Lab/Lab Manual/Section-1.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-034 DBMS Lab",
+        "path": "3rd Semester/BCSL-034 DBMS Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Manual",
+            "path": "3rd Semester/BCSL-034 DBMS Lab/Lab Manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "Section 1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/BCSL-034 DBMS Lab/Lab Manual/Section 1.pdf",
+                "sizeMb": "0.4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-023 Introduction to Database Management Systems",
+        "path": "3rd Semester/MCS-023 Introduction to Database Management Systems",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 The Database Management System Concepts",
+            "path": "3rd Semester/MCS-023 Introduction to Database Management Systems/Block-1 The Database Management System Concepts",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-1 The Database Management System Concepts/Unit-1.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-1 The Database Management System Concepts/Unit-2.pdf",
+                "sizeMb": "2.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-1 The Database Management System Concepts/Unit-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-1 The Database Management System Concepts/Unit-4.pdf",
+                "sizeMb": "5.8"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Structured Query Language and Transaction Management",
+            "path": "3rd Semester/MCS-023 Introduction to Database Management Systems/Block-2 Structured Query Language and Transaction Management",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit 1.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-2 Structured Query Language and Transaction Management/Unit 1.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit 2.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-2 Structured Query Language and Transaction Management/Unit 2.pdf",
+                "sizeMb": "0.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-2 Structured Query Language and Transaction Management/Unit-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-2 Structured Query Language and Transaction Management/Unit-4.pdf",
+                "sizeMb": "1.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Study Centre Management System  A Case Study",
+            "path": "3rd Semester/MCS-023 Introduction to Database Management Systems/Block-4 Study Centre Management System  A Case Study",
+            "children": [
+              {
+                "type": "file",
+                "name": "Block-4.pdf",
+                "path": "/BCA_NEW_Books/3rd Semester/MCS-023 Introduction to Database Management Systems/Block-4 Study Centre Management System  A Case Study/Block-4.pdf",
+                "sizeMb": "5.0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "4th Semester",
+    "path": "4th Semester",
+    "children": [
+      {
+        "type": "dir",
+        "name": "BCS-040 Statistical Techniques",
+        "path": "4th Semester/BCS-040 Statistical Techniques",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Statistics and Probability",
+            "path": "4th Semester/BCS-040 Statistical Techniques/Block-1 Statistics and Probability",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-1 Statistics and Probability/Unit-1.pdf",
+                "sizeMb": "5.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-1 Statistics and Probability/Unit-2.pdf",
+                "sizeMb": "4.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-1 Statistics and Probability/Unit-3.pdf",
+                "sizeMb": "7.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Statistical Inferences",
+            "path": "4th Semester/BCS-040 Statistical Techniques/Block-2 Statistical Inferences",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-2 Statistical Inferences/Unit-4.pdf",
+                "sizeMb": "1.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-2 Statistical Inferences/Unit-5.pdf",
+                "sizeMb": "0.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-6.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-2 Statistical Inferences/Unit-6.pdf",
+                "sizeMb": "3.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-7.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-2 Statistical Inferences/Unit-7.pdf",
+                "sizeMb": "0.9"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Applied Statistical Methods",
+            "path": "4th Semester/BCS-040 Statistical Techniques/Block-3 Applied Statistical Methods",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-10.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-3 Applied Statistical Methods/Unit-10.pdf",
+                "sizeMb": "1.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-11.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-3 Applied Statistical Methods/Unit-11.pdf",
+                "sizeMb": "1.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-8.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-3 Applied Statistical Methods/Unit-8.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-9.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-3 Applied Statistical Methods/Unit-9.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Sampling",
+            "path": "4th Semester/BCS-040 Statistical Techniques/Block-4 Sampling",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-12.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-4 Sampling/Unit-12.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-13.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-4 Sampling/Unit-13.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-14.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-040 Statistical Techniques/Block-4 Sampling/Unit-14.pdf",
+                "sizeMb": "0.9"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-041 Fundamentals of Computer Networks",
+        "path": "4th Semester/BCS-041 Fundamentals of Computer Networks",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Concepts of Communication and Networking",
+            "path": "4th Semester/BCS-041 Fundamentals of Computer Networks/Block-1 Concepts of Communication and Networking",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-1 Concepts of Communication and Networking/Unit-1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-1 Concepts of Communication and Networking/Unit-2.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-1 Concepts of Communication and Networking/Unit-3.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-1 Concepts of Communication and Networking/Unit-4.pdf",
+                "sizeMb": "0.6"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Networks and Devices",
+            "path": "4th Semester/BCS-041 Fundamentals of Computer Networks/Block-2 Networks and Devices",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-2 Networks and Devices/Unit-1.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-2 Networks and Devices/Unit-2.pdf",
+                "sizeMb": "1.0"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-2 Networks and Devices/Unit-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-2 Networks and Devices/Unit-4.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Network Transport and Application Layer",
+            "path": "4th Semester/BCS-041 Fundamentals of Computer Networks/Block-3 Network Transport and Application Layer",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-3 Network Transport and Application Layer/Unit-1.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-3 Network Transport and Application Layer/Unit-2.pdf",
+                "sizeMb": "0.9"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-3 Network Transport and Application Layer/Unit-3.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-3 Network Transport and Application Layer/Unit-4.pdf",
+                "sizeMb": "0.7"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Network Design Security",
+            "path": "4th Semester/BCS-041 Fundamentals of Computer Networks/Block-4 Network Design Security",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-4 Network Design Security/Unit-1.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-4 Network Design Security/Unit-2.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-4 Network Design Security/Unit-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-041 Fundamentals of Computer Networks/Block-4 Network Design Security/Unit-4.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-042 Introduction to Algorithm Design",
+        "path": "4th Semester/BCS-042 Introduction to Algorithm Design",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Introduction to Algorithm",
+            "path": "4th Semester/BCS-042 Introduction to Algorithm Design/Block-1 Introduction to Algorithm",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-1 Introduction to Algorithm/Unit-1.pdf",
+                "sizeMb": "1.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-1 Introduction to Algorithm/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-1 Introduction to Algorithm/Unit-3.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Design Techniques",
+            "path": "4th Semester/BCS-042 Introduction to Algorithm Design/Block-2 Design Techniques",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-2 Design Techniques/Unit-1.pdf",
+                "sizeMb": "1.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-2 Design Techniques/Unit-2.pdf",
+                "sizeMb": "1.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCS-042 Introduction to Algorithm Design/Block-2 Design Techniques/Unit-3.pdf",
+                "sizeMb": "0.6"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-043 Java Programming Lab",
+        "path": "4th Semester/BCSL-043 Java Programming Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Manual",
+            "path": "4th Semester/BCSL-043 Java Programming Lab/Lab Manual",
+            "children": [
+              {
+                "type": "dir",
+                "name": "Old",
+                "path": "4th Semester/BCSL-043 Java Programming Lab/Lab Manual/Old",
+                "children": [
+                  {
+                    "type": "file",
+                    "name": "BCSL-043  Java Programming Lab.pdf",
+                    "path": "/BCA_NEW_Books/4th Semester/BCSL-043 Java Programming Lab/Lab Manual/Old/BCSL-043  Java Programming Lab.pdf",
+                    "sizeMb": "0.3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-044 Statistical Techniques Lab",
+        "path": "4th Semester/BCSL-044 Statistical Techniques Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Lab",
+            "path": "4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab",
+            "children": [
+              {
+                "type": "dir",
+                "name": "Practical - Unit-1 Figures",
+                "path": "4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Practical - Unit-1 Figures",
+                "children": []
+              },
+              {
+                "type": "file",
+                "name": "Section-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-1.pdf",
+                "sizeMb": "2.0"
+              },
+              {
+                "type": "file",
+                "name": "Section-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-2.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Section-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-3.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "dir",
+                "name": "Section-4 Control Charts and Timeseries",
+                "path": "4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-4 Control Charts and Timeseries",
+                "children": []
+              },
+              {
+                "type": "file",
+                "name": "Section-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-4.pdf",
+                "sizeMb": "1.5"
+              },
+              {
+                "type": "file",
+                "name": "Section-5.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-044 Statistical Techniques Lab/Block-1 Lab/Section-5.pdf",
+                "sizeMb": "0.9"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-045 Algorithm Design Lab",
+        "path": "4th Semester/BCSL-045 Algorithm Design Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab Manual",
+            "path": "4th Semester/BCSL-045 Algorithm Design Lab/Lab Manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "Lab Manual.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/BCSL-045 Algorithm Design Lab/Lab Manual/Lab Manual.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCS-024 Object Oriented Technology and Java Programming",
+        "path": "4th Semester/MCS-024 Object Oriented Technology and Java Programming",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Object Oriented Technology and Java",
+            "path": "4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-1 Object Oriented Technology and Java",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-1 Object Oriented Technology and Java/Unit-1.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-1 Object Oriented Technology and Java/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-1 Object Oriented Technology and Java/Unit-3.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-1 Object Oriented Technology and Java/Unit-4.pdf",
+                "sizeMb": "0.5"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Object Oriented Concepts and Exceptions Handling",
+            "path": "4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-2 Object Oriented Concepts and Exceptions Handling",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-2 Object Oriented Concepts and Exceptions Handling/Unit-1.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-2 Object Oriented Concepts and Exceptions Handling/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-2 Object Oriented Concepts and Exceptions Handling/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-2 Object Oriented Concepts and Exceptions Handling/Unit-4.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Multithreading IO and String Handling",
+            "path": "4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-3 Multithreading IO and String Handling",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-3 Multithreading IO and String Handling/Unit-1.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-3 Multithreading IO and String Handling/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-3 Multithreading IO and String Handling/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-3 Multithreading IO and String Handling/Unit-4.pdf",
+                "sizeMb": "0.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Applets Programming and Advanced Java Concepts",
+            "path": "4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-4 Applets Programming and Advanced Java Concepts",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-4 Applets Programming and Advanced Java Concepts/Unit-1.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-4 Applets Programming and Advanced Java Concepts/Unit-2.pdf",
+                "sizeMb": "0.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-4 Applets Programming and Advanced Java Concepts/Unit-3.pdf",
+                "sizeMb": "0.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCS-024 Object Oriented Technology and Java Programming/Block-4 Applets Programming and Advanced Java Concepts/Unit-4.pdf",
+                "sizeMb": "0.4"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "MCSL-016 Internet Concepts and Web Design",
+        "path": "4th Semester/MCSL-016 Internet Concepts and Web Design",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Scripting Languages",
+            "path": "4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-1.pdf",
+                "sizeMb": "1.4"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-2.pdf",
+                "sizeMb": "2.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-3.pdf",
+                "sizeMb": "2.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-4.pdf",
+                "sizeMb": "1.6"
+              },
+              {
+                "type": "file",
+                "name": "Unit-5.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-5.pdf",
+                "sizeMb": "1.8"
+              },
+              {
+                "type": "file",
+                "name": "Unit-6.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-1 Scripting Languages/Unit-6.pdf",
+                "sizeMb": "7.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Lab Manual",
+            "path": "4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "SECTION-1.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual/SECTION-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "SECTION-2.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual/SECTION-2.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "SECTION-3.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual/SECTION-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "SECTION-4.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual/SECTION-4.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "SECTION-5.pdf",
+                "path": "/BCA_NEW_Books/4th Semester/MCSL-016 Internet Concepts and Web Design/Block-2 Lab Manual/SECTION-5.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "5th Semester",
+    "path": "5th Semester",
+    "children": [
+      {
+        "type": "dir",
+        "name": "BCS-052 Network Programming and Administration",
+        "path": "5th Semester/BCS-052 Network Programming and Administration",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 TCPIP Protocols",
+            "path": "5th Semester/BCS-052 Network Programming and Administration/Block-1 TCPIP Protocols",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-1 TCPIP Protocols/Unit-1.pdf",
+                "sizeMb": "4.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-1 TCPIP Protocols/Unit-2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-1 TCPIP Protocols/Unit-3.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-1 TCPIP Protocols/Unit-4.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Fundamentals of TCPIP Programming",
+            "path": "5th Semester/BCS-052 Network Programming and Administration/Block-2 Fundamentals of TCPIP Programming",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-2 Fundamentals of TCPIP Programming/Unit-1.pdf",
+                "sizeMb": "1.1"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-2 Fundamentals of TCPIP Programming/Unit-2.pdf",
+                "sizeMb": "1.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-2 Fundamentals of TCPIP Programming/Unit-3.pdf",
+                "sizeMb": "0.3"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Network Administration with Linux",
+            "path": "5th Semester/BCS-052 Network Programming and Administration/Block-3 Network Administration with Linux",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-3 Network Administration with Linux/Unit-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-3 Network Administration with Linux/Unit-2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-3 Network Administration with Linux/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-052 Network Programming and Administration/Block-3 Network Administration with Linux/Unit-4.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCS-055 Business Communication",
+        "path": "5th Semester/BCS-055 Business Communication",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Business Social Skills and the Recruitment Process",
+            "path": "5th Semester/BCS-055 Business Communication/Block-1 Business Social Skills and the Recruitment Process",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-1 Business Social Skills and the Recruitment Process/Unit-1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-1 Business Social Skills and the Recruitment Process/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-1 Business Social Skills and the Recruitment Process/Unit-3.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-1 Business Social Skills and the Recruitment Process/Unit-4.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-2 Interviews",
+            "path": "5th Semester/BCS-055 Business Communication/Block-2 Interviews",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-2 Interviews/Unit-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-2 Interviews/Unit-2.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-2 Interviews/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-2 Interviews/Unit-4.pdf",
+                "sizeMb": "0.4"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-3 Business Writing",
+            "path": "5th Semester/BCS-055 Business Communication/Block-3 Business Writing",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-3 Business Writing/Unit-1.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-3 Business Writing/Unit-2.pdf",
+                "sizeMb": "0.2"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-3 Business Writing/Unit-3.pdf",
+                "sizeMb": "0.3"
+              },
+              {
+                "type": "file",
+                "name": "Unit-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-3 Business Writing/Unit-4.pdf",
+                "sizeMb": "0.2"
+              }
+            ]
+          },
+          {
+            "type": "dir",
+            "name": "Block-4 Cross Cultural Communication",
+            "path": "5th Semester/BCS-055 Business Communication/Block-4 Cross Cultural Communication",
+            "children": [
+              {
+                "type": "file",
+                "name": "Unit-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-4 Cross Cultural Communication/Unit-1.pdf",
+                "sizeMb": "0.7"
+              },
+              {
+                "type": "file",
+                "name": "Unit-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-4 Cross Cultural Communication/Unit-2.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Unit-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCS-055 Business Communication/Block-4 Cross Cultural Communication/Unit-3.pdf",
+                "sizeMb": "0.5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-056 Network Programming and Administration Lab",
+        "path": "5th Semester/BCSL-056 Network Programming and Administration Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Block-1 Networking Lab",
+            "path": "5th Semester/BCSL-056 Network Programming and Administration Lab/Block-1 Networking Lab",
+            "children": [
+              {
+                "type": "file",
+                "name": "Section-1.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCSL-056 Network Programming and Administration Lab/Block-1 Networking Lab/Section-1.pdf",
+                "sizeMb": "0.5"
+              },
+              {
+                "type": "file",
+                "name": "Section-2.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCSL-056 Network Programming and Administration Lab/Block-1 Networking Lab/Section-2.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Section-3.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCSL-056 Network Programming and Administration Lab/Block-1 Networking Lab/Section-3.pdf",
+                "sizeMb": "0.1"
+              },
+              {
+                "type": "file",
+                "name": "Section-4.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCSL-056 Network Programming and Administration Lab/Block-1 Networking Lab/Section-4.pdf",
+                "sizeMb": "0.1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "dir",
+        "name": "BCSL-057 Web Programming Lab",
+        "path": "5th Semester/BCSL-057 Web Programming Lab",
+        "children": [
+          {
+            "type": "dir",
+            "name": "Lab manual",
+            "path": "5th Semester/BCSL-057 Web Programming Lab/Lab manual",
+            "children": [
+              {
+                "type": "file",
+                "name": "Lab Manual.pdf",
+                "path": "/BCA_NEW_Books/5th Semester/BCSL-057 Web Programming Lab/Lab manual/Lab Manual.pdf",
+                "sizeMb": "2.4"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "dir",
+    "name": "BCA Revised Programme Guide",
+    "path": "BCA Revised Programme Guide",
+    "children": [
+      {
+        "type": "file",
+        "name": "BCA Revised Programme Guide.pdf",
+        "path": "/BCA_NEW_Books/BCA Revised Programme Guide/BCA Revised Programme Guide.pdf",
+        "sizeMb": "1.6"
+      }
+    ]
+  }
+]
