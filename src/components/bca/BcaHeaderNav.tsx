@@ -10,7 +10,7 @@ import {
   Code2, Lock, ArrowRight, Smartphone, Laptop
 } from 'lucide-react';
 import { bcaSemesters, BcaSemester, BcaSubject } from '@/data/bcaCoursesData';
-import { duCsSemesters, ignouMcaSemesters, UniversitySemester, UniversitySubject } from '@/data/universityCoursesData';
+import { duCsSemesters, UniversitySemester, UniversitySubject } from '@/data/universityCoursesData';
 import { 
   PRACTICAL_LESSONS, 
   PRACTICAL_SPRINTS, 
@@ -40,7 +40,7 @@ export default function BcaHeaderNav({
   const { theme, setTheme, resolvedTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
-  const [modalUniversityTab, setModalUniversityTab] = useState<'practical' | 'bca' | 'du' | 'mca'>('practical');
+  const [modalUniversityTab, setModalUniversityTab] = useState<'practical' | 'bca' | 'du'>('practical');
   const { 
     user, 
     completedDays, 
@@ -248,7 +248,7 @@ export default function BcaHeaderNav({
             </div>
 
             {/* Curriculum Switcher inside Dropdown */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 p-1 bg-slate-100 dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-2xl">
+            <div className="grid grid-cols-3 gap-1.5 p-1 bg-slate-100 dark:bg-neutral-900 border border-slate-200 dark:border-neutral-800 rounded-2xl">
               <button
                 type="button"
                 onClick={() => setModalUniversityTab('practical')}
@@ -286,19 +286,6 @@ export default function BcaHeaderNav({
               >
                 <Building2 size={13} className="shrink-0" />
                 <span className="truncate">DU CS</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setModalUniversityTab('mca')}
-                className={`py-2 px-1.5 rounded-xl text-[11px] font-bold transition-all flex items-center justify-center gap-1.5 cursor-pointer truncate ${
-                  modalUniversityTab === 'mca'
-                    ? 'bg-blue-600 text-white shadow-sm font-black'
-                    : 'text-slate-600 hover:text-black dark:text-slate-400 dark:hover:text-white'
-                }`}
-              >
-                <Sparkles size={13} className="shrink-0" />
-                <span className="truncate">MCA (PG)</span>
               </button>
             </div>
 
@@ -557,49 +544,7 @@ export default function BcaHeaderNav({
                     </div>
                   </div>
                 ))
-              ) : (
-                /* MCA Subjects */
-                ignouMcaSemesters.map((sem: UniversitySemester) => (
-                  <div key={`modal-mca-${sem.id}`} className="space-y-2">
-                    <div className="text-[10px] font-black uppercase tracking-widest text-blue-600 dark:text-blue-400 flex items-center justify-between">
-                      <span>MCA • {sem.name}</span>
-                      <Link
-                        href={`/bca?prog=ignou-mca`}
-                        onClick={() => setDropdownOpen(false)}
-                        className="text-blue-600 dark:text-blue-400 hover:underline text-[9px]"
-                      >
-                        View Full Syllabus
-                      </Link>
-                    </div>
-
-                    <div className="space-y-1">
-                      {sem.subjects.map((sub: UniversitySubject) => {
-                        const isCurrent = sub.code.toUpperCase() === currentSubjectCode.toUpperCase();
-                        return (
-                          <button
-                            key={sub.code}
-                            onClick={() => {
-                              setDropdownOpen(false);
-                              router.push(`/bca?prog=ignou-mca`);
-                            }}
-                            className={`w-full text-left p-2.5 rounded-xl border transition-all flex items-center justify-between gap-2 text-xs font-bold cursor-pointer ${
-                              isCurrent
-                                ? "bg-blue-50 dark:bg-neutral-900 border-blue-600 text-blue-600 dark:text-blue-400"
-                                : "bg-white hover:bg-slate-50 dark:bg-neutral-950 dark:hover:bg-neutral-900 border-slate-200 dark:border-neutral-800 text-slate-800 dark:text-slate-200"
-                            }`}
-                          >
-                            <div className="min-w-0 truncate">
-                              <span className="text-[10px] font-black text-blue-600 dark:text-blue-400 mr-2 uppercase">{sub.code}</span>
-                              <span className="truncate">{sub.name}</span>
-                            </div>
-                            {isCurrent && <CheckCircle2 size={14} className="text-blue-600 dark:text-blue-400 shrink-0" />}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                ))
-              )}
+              ) : null}
             </div>
           </div>
         </>
