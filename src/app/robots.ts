@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/profile'],
     },
-    sitemap: 'https://cs.nextsem.online/sitemap.xml',
+    sitemap: 'https://bca.nextsem.online/sitemap.xml',
   };
 }
