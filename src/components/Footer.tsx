@@ -10,9 +10,14 @@ const Footer = () => {
         <div className="flex flex-col items-center md:items-start gap-1">
           <div className="flex items-center gap-2.5">
             <img src="/logo.svg" alt="Nextsem Logo" className="w-6 h-6 rounded-md border border-emerald-500/20" />
-            <span className="text-white font-black text-xs md:text-sm tracking-wider uppercase">Nextsem Academy</span>
+            <span className="text-white font-black text-xs md:text-sm tracking-wider uppercase">Nextsem BCA</span>
           </div>
-          <span className="text-[10px] text-slate-500 font-bold">Start your journey to become a job-ready Front End Developer.</span>
+          <span className="text-[10px] text-slate-500 font-bold">IGNOU BCA Complete Semester Textbooks, Notes & Unit Guides.</span>
+          <div className="flex items-center gap-2 mt-1">
+            <a href="https://nextsem.online" target="_blank" rel="noopener noreferrer" className="text-[10px] text-blue-400 hover:underline">🚀 Full-Stack Web Dev</a>
+            <span className="text-slate-600">•</span>
+            <a href="https://ncert.nextsem.online" target="_blank" rel="noopener noreferrer" className="text-[10px] text-emerald-400 hover:underline">📚 NCERT 1-12 Books</a>
+          </div>
         </div>
 
         {/* Legal Pages & Links required by AdSense */}
