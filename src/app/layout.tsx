@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     "ignou bca syllabus semester wise",
     "ignou online learning free"
   ],
-  authors: [{ name: "Er. Manoj Kumar", url: "https://cs.nextsem.online" }],
+  authors: [{ name: "Er. Manoj Kumar", url: "https://bca.nextsem.online" }],
   creator: "Er. Manoj Kumar",
   publisher: "Nextsem Academy",
   formatDetection: {
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "CS Guide by NextSem | University Computer Science (BCA & MCA)",
     description: "Universal University Computer Science curriculum, textbook units, practical labs, and interactive simulators by Er. Manoj Kumar.",
-    url: "https://cs.nextsem.online",
+    url: "https://bca.nextsem.online",
     siteName: "Nextsem Academy",
     images: [
       {
