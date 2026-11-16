@@ -42,10 +42,13 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://cs.nextsem.online"),
-  title: "CS Guide by NextSem | University Computer Science (BCA & MCA) | Er. Manoj Kumar",
-  description: "Universal University Computer Science curriculum, line-by-line textbook units, practical coding labs, and interactive simulators for all CS students by Er. Manoj Kumar.",
+  metadataBase: new URL("https://bca.nextsem.online"),
+  title: "NextSem BCA | IGNOU BCA Interactive Textbook & PDF Tree | Er. Manoj Kumar",
+  description: "Official IGNOU BCA Curriculum, structured Semester-wise Block & Unit textbooks, PDF viewer, and interactive CS learning by Er. Manoj Kumar.",
   manifest: "/manifest.json",
+  other: {
+    "google-adsense-account": "ca-pub-5947565211927754",
+  },
   keywords: [
     "ignou",
     "ignou bca",
@@ -152,6 +155,13 @@ export default function RootLayout({
           id="theme-anti-crash-initializer"
           src="/theme-init.js"
           strategy="beforeInteractive"
+        />
+        {/* Google AdSense Script */}
+        <Script
+          id="adsbygoogle-init"
+          strategy="afterInteractive"
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5947565211927754"
+          crossOrigin="anonymous"
         />
 
         <ThemeProvider
