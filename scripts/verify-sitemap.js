@@ -30,12 +30,14 @@ try {
 
   let missingCount = 0;
   requiredPaths.forEach((subpath) => {
-    const primaryUrl = `https://cs.nextsem.online${subpath}`;
-    const primaryUrlWithSlash = subpath === '' ? 'https://cs.nextsem.online/' : primaryUrl;
+    const primaryUrl = `https://bca.nextsem.online${subpath}`;
+    const primaryUrlWithSlash = subpath === '' ? 'https://bca.nextsem.online/' : primaryUrl;
     const legacyUrl = `https://ignou-study-notes-by-nextsem.web.app${subpath}`;
     const legacyUrlWithSlash = subpath === '' ? 'https://ignou-study-notes-by-nextsem.web.app/' : legacyUrl;
+    const oldCsUrl = `https://cs.nextsem.online${subpath}`;
+    const oldCsUrlWithSlash = subpath === '' ? 'https://cs.nextsem.online/' : oldCsUrl;
 
-    const found = content.includes(primaryUrl) || content.includes(primaryUrlWithSlash) || content.includes(legacyUrl) || content.includes(legacyUrlWithSlash);
+    const found = content.includes(primaryUrl) || content.includes(primaryUrlWithSlash) || content.includes(legacyUrl) || content.includes(legacyUrlWithSlash) || content.includes(oldCsUrl) || content.includes(oldCsUrlWithSlash);
 
     if (!found) {
       console.error(`❌ Error: sitemap is missing required URL for path: "${subpath || '/'}"`);
