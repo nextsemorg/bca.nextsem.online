@@ -60,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const courseRoutes = searchIndex
     .filter((chapter) => !chapter.id.startsWith("p1-"))
     .map((chapter) => ({
-      url: `${baseUrl}/book/${chapter.id}`,
+      url: `${baseUrl}/book/${encodeURIComponent(chapter.id)}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
       priority: 0.8,
