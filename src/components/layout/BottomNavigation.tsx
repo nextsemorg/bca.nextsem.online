@@ -40,8 +40,34 @@ const BottomNavigation = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [isNative, setIsNative] = useState(false);
 
-  const [navVisible] = useState<boolean>(true);
+  const [navVisible, setNavVisible] = useState<boolean>(true);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    let prevY = window.scrollY;
+    let ticking = false;
+
+    const handleScroll = () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          const currentY = window.scrollY;
+          if (currentY > prevY && currentY > 60) {
+            setNavVisible(false);
+          } else if (currentY < prevY || currentY <= 20) {
+            setNavVisible(true);
+          }
+          prevY = currentY;
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -428,8 +454,8 @@ const BottomNavigation = () => {
 
       {/* Full-width Pinned Edge-to-Edge Bottom Navigation Bar (Visible on Mobile) */}
       <nav 
-        className={`fixed left-4 right-4 bottom-2 z-[999] md:hidden select-none bg-white/95 dark:bg-[#0c1328]/95 backdrop-blur-2xl border-2 border-emerald-500/50 rounded-3xl shadow-[0_8px_30px_rgba(4,170,109,0.25)] transition-transform duration-300 ${
-          navVisible ? 'translate-y-0' : 'translate-y-full'
+        className={`fixed left-4 right-4 bottom-2 z-[999] md:hidden select-none bg-white/95 dark:bg-[#0c1328]/95 backdrop-blur-2xl border-2 border-emerald-500/50 rounded-3xl shadow-[0_8px_30px_rgba(4,170,109,0.25)] transition-all duration-300 print:hidden ${
+          navVisible ? 'translate-y-0 opacity-100 pointer-events-auto' : 'translate-y-[150%] opacity-0 pointer-events-none'
         }`}
         style={{ paddingBottom: 'calc(0.6rem + env(safe-area-inset-bottom))', paddingTop: '0.6rem' }}
       >
