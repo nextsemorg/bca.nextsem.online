@@ -204,7 +204,7 @@ export default function BCSL013SolvedAssignmentMobileFirst() {
               onClick={() => scrollToSection("q5")}
               className="px-2.5 py-1 rounded-full whitespace-nowrap bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer shrink-0"
             >
-              Q5 Outlook
+              Q5 Gmail
             </button>
             <button
               onClick={() => scrollToSection("sprintTracker")}
@@ -233,7 +233,7 @@ export default function BCSL013SolvedAssignmentMobileFirst() {
                 BCSL-013 Solved Assignment &amp; Practical Files
               </h2>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Complete solutions with verified Linux commands, PowerPoint presentation, Word essay &amp; flyer, Excel nested IF marksheet, and Outlook configuration.
+                Complete solutions with verified Linux commands, PowerPoint presentation, Word essay &amp; flyer, Excel nested IF marksheet, and Gmail &amp; Google Calendar configuration.
               </p>
             </div>
 
@@ -1043,7 +1043,7 @@ EOF`}
         </section>
 
         {/* =========================================================================
-            QUESTION 5: MS OUTLOOK / EMAIL CONFIGURATION (16 MARKS)
+            QUESTION 5: GMAIL & GOOGLE CALENDAR / EMAIL CONFIGURATION (16 MARKS)
             ========================================================================= */}
         <section id="q5" className="bg-white dark:bg-[#111827] rounded-2xl border border-[#E2E8F0] dark:border-slate-800 shadow-sm overflow-hidden scroll-mt-24">
           <button
@@ -1059,10 +1059,10 @@ EOF`}
                   <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded bg-cyan-100 dark:bg-cyan-900/60 text-cyan-700 dark:text-cyan-300">
                     Q5 • 16 Marks
                   </span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400">Outlook &amp; Rules</span>
+                  <span className="text-xs text-slate-500 dark:text-slate-400">Gmail &amp; Filters</span>
                 </div>
                 <h3 className="text-sm sm:text-base font-black text-slate-900 dark:text-white truncate">
-                  MS Outlook Scheduling, Email Templates &amp; Junk Rules
+                  Gmail &amp; Google Calendar Scheduling, Email Templates &amp; Spam Filters
                 </h3>
               </div>
             </div>
@@ -1078,14 +1078,21 @@ EOF`}
           {accordions.q5 && (
             <div className="p-4 sm:p-6 border-t border-[#E2E8F0] dark:border-slate-800 space-y-6">
               
-              {/* 5a: Meeting Schedule */}
-              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5 text-xs">
+              {/* 5a: Meeting Schedule via Google Calendar */}
+              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2 text-xs">
                 <div className="font-extrabold text-slate-900 dark:text-white text-xs sm:text-sm">
-                  a) Weekly Recurring Meeting (3 Consecutive Weeks):
+                  a) Schedule Weekly Recurring Meeting in Google Calendar (3 Consecutive Weeks):
                 </div>
                 <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-[11px]">
-                  <strong>Outlook Action:</strong> Open Calendar &gt; Click <code>New Meeting</code> &gt; Title: <em>&quot;BCSL-013 Weekly Group Study&quot;</em> &gt; Attendees: <code>arvind@bca.in, ajay@bca.in, rehman@bca.in, roger@bca.in</code> &gt; Start Time: Saturday 10:00 AM &gt; Click <code>Recurrence</code> &gt; Recur weekly on Saturday &gt; End after <em>3 occurrences</em> &gt; Click <code>Send</code>.
+                  <strong>Gmail / Google Calendar Action:</strong> In Gmail, open the side panel and click <strong>Google Calendar</strong> (or navigate to <code>calendar.google.com</code>) &gt; Click <code>+ Create &gt; Event</code>:
                 </p>
+                <ol className="list-decimal list-inside space-y-1 text-slate-700 dark:text-slate-300 leading-relaxed text-[11px]">
+                  <li><strong>Title:</strong> Enter <em>&quot;BCSL-013 Weekly Group Study&quot;</em>.</li>
+                  <li><strong>Date &amp; Time:</strong> Select upcoming <strong>Saturday, 10:00 AM – 12:00 PM</strong>.</li>
+                  <li><strong>Recurrence:</strong> Click the recurrence dropdown (defaults to <em>&quot;Does not repeat&quot;</em>) &gt; Select <strong>Custom...</strong> &gt; Set <em>Repeat every 1 week on Saturday</em> &gt; Under <em>Ends</em>, choose <strong>After 3 occurrences</strong> &gt; Click <strong>Done</strong>.</li>
+                  <li><strong>Add Guests (Attendees):</strong> Type <code>arvind@bca.in, ajay@bca.in, rehman@bca.in, roger@bca.in</code> in the <em>Add guests</em> field.</li>
+                  <li><strong>Video Conferencing / Description:</strong> Optionally click <em>Add Google Meet video conferencing</em> &gt; Click <code>Save</code> &gt; Click <code>Send</code> to dispatch calendar invitations to all attendees.</li>
+                </ol>
               </div>
 
               {/* 5b: Styled Mail Client Box with One-Tap Copy */}
@@ -1145,17 +1152,18 @@ EOF`}
                 </div>
               </div>
 
-              {/* 5d: Junk Email Auto-Delete Rule */}
+              {/* 5d: Gmail Filter to Automatically Delete Junk / Spam Emails */}
               <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2 text-xs">
                 <div className="font-extrabold text-slate-900 dark:text-white text-xs sm:text-sm">
-                  d) Configure Outlook Rule to Automatically Delete Junk Emails:
+                  d) Configure Gmail Filter &amp; Block Rules to Automatically Delete Junk / Spam Emails:
                 </div>
                 <ol className="list-decimal list-inside space-y-1 text-slate-700 dark:text-slate-300 leading-relaxed text-[11px]">
-                  <li>In Outlook, click <code>File &gt; Manage Rules &amp; Alerts</code>.</li>
-                  <li>Click <code>New Rule</code> &gt; Select <em>&quot;Apply rule on messages I receive&quot;</em> &gt; Click <code>Next</code>.</li>
-                  <li>Under conditions, check <em>&quot;from people or public group&quot;</em> and enter <code>spammer@junkdomain.com</code> &gt; Click <code>Next</code>.</li>
-                  <li>Under actions, check <em>&quot;permanently delete it&quot;</em> (or <em>&quot;delete it&quot;</em> to move to Trash) &gt; Click <code>Next</code>.</li>
-                  <li>Check <em>&quot;Turn on this rule&quot;</em> &gt; Click <code>Finish</code> &gt; Click <code>Apply</code> and <code>OK</code>.</li>
+                  <li>In <strong>Gmail</strong>, click the <strong>Show search options</strong> icon (slider icon on the right side of the search bar at the top).</li>
+                  <li>In the search filter popup, enter the spammer address in the <strong>From:</strong> field (e.g., <code>spammer@junkdomain.com</code> or domain <code>*@junkdomain.com</code>).</li>
+                  <li>Click the <code>Create filter</code> button at the bottom-right of the search panel.</li>
+                  <li>In the filter actions list, check <strong>Delete it</strong> (automatically routes incoming matches directly to <em>Trash</em>) and optionally check <strong>Never mark it as important</strong>.</li>
+                  <li>Check <em>&quot;Also apply filter to matching conversations&quot;</em> to clean existing junk &gt; Click <code>Create filter</code>.</li>
+                  <li><strong>Alternative Instant Action:</strong> Open the email &gt; Click <strong>More</strong> (three vertical dots ⋮) on the right &gt; Select <em>&quot;Block [Sender]&quot;</em> or <em>&quot;Filter messages like this&quot;</em>.</li>
                 </ol>
               </div>
 
@@ -1224,10 +1232,10 @@ EOF`}
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-1.5">
-                  <span className="text-[10px] font-black uppercase text-indigo-600 dark:text-indigo-400">Q4. Outlook Rules</span>
-                  <div className="font-bold text-slate-900 dark:text-white">What is the distinction between Delete and Permanent Delete?</div>
+                  <span className="text-[10px] font-black uppercase text-indigo-600 dark:text-indigo-400">Q4. Gmail Filters &amp; Trash</span>
+                  <div className="font-bold text-slate-900 dark:text-white">How does Gmail handle Deleted emails versus Spam filters?</div>
                   <p className="text-slate-600 dark:text-slate-400 text-[11px] leading-relaxed">
-                    Standard delete moves messages to the Deleted Items folder for recovery. Permanent delete bypasses Deleted Items and purges messages immediately.
+                    When a filter applies &quot;Delete it&quot;, the email moves to <strong>Trash (Bin)</strong>, where it is automatically and permanently purged after 30 days. Clicking <em>&quot;Delete forever&quot;</em> in Trash bypasses recovery and purges the message immediately.
                   </p>
                 </div>
               </div>
