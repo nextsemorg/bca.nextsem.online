@@ -1,0 +1,88 @@
+[
+  {
+    "semester": "Semester-1",
+    "session": "June 2026",
+    "sessionKey": "june-2026",
+    "papers": [
+      {
+        "courseCode": "BCS-012",
+        "courseName": "Basic Mathematics",
+        "fileName": "BCS-012-June-2026.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/June-2026/BCS-012-June-2026.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BCS-011 / BCS-111",
+        "courseName": "Computer Basics and PC Software",
+        "fileName": "BCS-011-June-2026.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/June-2026/BCS-011-June-2026.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BEGLA-136",
+        "courseName": "English at the Workplace",
+        "fileName": "BEGLA-136-June-2026.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/June-2026/BEGLA-136-June-2026.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BEVAE-181",
+        "courseName": "Environmental Studies",
+        "fileName": "BEVAE-181-June-2026.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/June-2026/BEVAE-181-June-2026.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 50,
+        "timeHours": 2
+      }
+    ]
+  },
+  {
+    "semester": "Semester-1",
+    "session": "December 2025",
+    "sessionKey": "dec-2025",
+    "papers": [
+      {
+        "courseCode": "BCS-012",
+        "courseName": "Basic Mathematics",
+        "fileName": "BCS-012-Dec-2025.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/December-2025/BCS-012-Dec-2025.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BCS-011 / BCS-111",
+        "courseName": "Computer Basics and PC Software",
+        "fileName": "BCS-011-Dec-2025.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/December-2025/BCS-011-Dec-2025.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BEGLA-136",
+        "courseName": "English at the Workplace",
+        "fileName": "BEGLA-136-Dec-2025.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/December-2025/BEGLA-136-Dec-2025.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 100,
+        "timeHours": 3
+      },
+      {
+        "courseCode": "BEVAE-181",
+        "courseName": "Environmental Studies",
+        "fileName": "BEVAE-181-Dec-2025.pdf",
+        "path": "/BCA_NEW_PYP_with_Solutions/Semester-1/December-2025/BEVAE-181-Dec-2025.pdf",
+        "hasCompleteSolutions": true,
+        "maxMarks": 50,
+        "timeHours": 2
+      }
+    ]
+  }
+]

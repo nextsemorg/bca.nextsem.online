@@ -1,0 +1,242 @@
+{
+  "Semester-I": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/106424",
+      "text": "BCS-012 Mathematics"
+    },
+    {
+      "link": "/handle/123456789/106446",
+      "text": "BCS-111 Computer Basics and PC Software"
+    },
+    {
+      "link": "/handle/123456789/106422",
+      "text": "BCSL-013 Computer Basics and PC Software Lab"
+    },
+    {
+      "link": "/handle/123456789/106399",
+      "text": "BEGLA-136 English at the Workplace"
+    },
+    {
+      "link": "/handle/123456789/106393",
+      "text": "BEVAE-181 Environmental Studies"
+    }
+  ],
+  "Semester-II": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/106408",
+      "text": "FEG-02 Foundation course in English-2"
+    },
+    {
+      "link": "/handle/123456789/106436",
+      "text": "MCS-201 Programming in C and Python"
+    },
+    {
+      "link": "/handle/123456789/106417",
+      "text": "MCS-202 Computer Organisation"
+    },
+    {
+      "link": "/handle/123456789/106429",
+      "text": "MCS-203 Operating Systems"
+    },
+    {
+      "link": "/handle/123456789/106434",
+      "text": "MCSL-204 Windows and Linux Lab"
+    },
+    {
+      "link": "/handle/123456789/106435",
+      "text": "MCSL-205 C and Python Lab"
+    }
+  ],
+  "Semester-III": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/116624",
+      "text": "BCS-040 Statistical Techniques"
+    },
+    {
+      "link": "/handle/123456789/116605",
+      "text": "BCS-131 Programming in C++"
+    },
+    {
+      "link": "/handle/123456789/116597",
+      "text": "MCS-207 Database Management Systems"
+    },
+    {
+      "link": "/handle/123456789/116579",
+      "text": "MCS-208 Data Structures and Algorithms"
+    },
+    {
+      "link": "/handle/123456789/116575",
+      "text": "BCSL-135 DBMS and C++ Lab"
+    },
+    {
+      "link": "/handle/123456789/116596",
+      "text": "MCSL-209 Data Structures and Algorithms Lab"
+    }
+  ],
+  "Semester-IV": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/116657",
+      "text": "BCS-041 Fundamentals of Computer Networks"
+    },
+    {
+      "link": "/handle/123456789/116731",
+      "text": "BCS-053 Web Programming"
+    },
+    {
+      "link": "/handle/123456789/116652",
+      "text": "MCS-206 Object Oriented Programming Using Java"
+    },
+    {
+      "link": "/handle/123456789/116693",
+      "text": "BCOC-131 Financial Accounting"
+    },
+    {
+      "link": "/handle/123456789/120448",
+      "text": "BCSL-146 Object Oriented Programming using Java Lab"
+    },
+    {
+      "link": "/handle/123456789/120531",
+      "text": "BCSL-147 Web Programming Lab"
+    }
+  ],
+  "Semester-V": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/116704",
+      "text": "BCOS-184 E-Commerce"
+    },
+    {
+      "link": "/handle/123456789/116695",
+      "text": "BCS-042 Introduction to Algorithm Design"
+    },
+    {
+      "link": "/handle/123456789/116762",
+      "text": "BCS-051 Introduction to Software Engineering"
+    },
+    {
+      "link": "/handle/123456789/116715",
+      "text": "BECS-184 Data Analysis"
+    },
+    {
+      "link": "/handle/123456789/116710",
+      "text": "MSEI-023 Cyber Security"
+    },
+    {
+      "link": "/handle/123456789/124073",
+      "text": "BCSL-159 Introduction to Algorithm Design Lab"
+    },
+    {
+      "link": "/handle/123456789/123880",
+      "text": "BCSP-165 Project Guidelines"
+    }
+  ],
+  "Semester-VI": [
+    {
+      "link": "/handle/123456789/1",
+      "text": "IGNOU Self Learning Material (SLM)"
+    },
+    {
+      "link": "/handle/123456789/380",
+      "text": "Levels"
+    },
+    {
+      "link": "/handle/123456789/390",
+      "text": "Bachelor's Degree Programmes"
+    },
+    {
+      "link": "/handle/123456789/401",
+      "text": "Current"
+    },
+    {
+      "link": "/handle/123456789/116721",
+      "text": "BCOS-185 Entrepreneurship"
+    },
+    {
+      "link": "/handle/123456789/116726",
+      "text": "MSEI-027 Digital Forensics"
+    },
+    {
+      "link": "/handle/123456789/123878",
+      "text": "BCSP-165 Project Guidelines"
+    }
+  ]
+}

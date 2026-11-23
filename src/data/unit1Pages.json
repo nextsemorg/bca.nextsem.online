@@ -1,0 +1,102 @@
+[
+  {
+    "pageNumber": 1,
+    "text": "5 Determinants UNIT 1 DETERMINANTS Structure 1.0 Introduction 1.1 Objectives 1.2 Determinants of Order 2 and 3 1.3 Determinants of Order 3 1.4 Properties of Determinants 1.5 Application of Determinants 1.6 Answers to Check Your Progress 1.7 Summary 1.0 INTRODUCTION In this unit, we shall learn about determinants. Determinant is a square array of numbers symbolizing the sum of certain products of these numbers. Many complicated expressions can be easily handled, if they are expressed as ‘determinants’. A determinant of order n has n rows and n columns. In this unit, we shall study determinants of order 2 and 3 only. We shall also study many properties of determinants which help in evaluation of determinants. Determinants usually arise in connection with linear equations. For example, if the equations a1x + b1 = 0, and a2x + b2 = 0 are satisfied by the same value of x, then a1b2 – a2 b1 = 0. The expression a1b2 a2b1 is a called determinant of second order, and is denoted by There are many application of determinants. For example, we may use determinants to solve a system of linear equations by a method known as Cramer’s rule that we shall discuss in coordinate geometry. For example, in finding are of triangle whose three vertices are given. 1.1 OBJECTIVES After studying this unit, you should be able to : define the term determinant; evaluate determinants of order 2 and 3; use the properties of determinants for evaluation of determinants; use determinants to find area of a triangle; use determinants to solve a system of linear equations (Cramer’s Rule)"
+  },
+  {
+    "pageNumber": 2,
+    "text": "6 Algebra - I 1.2 DETERMINANTS OF ORDER 2 AND 3 We begin by defining the value of determinant of order 2. Definition : A determinant of order 2 is written as where a,b, c, d are complex numbers. It denotes the complex number ad – bc. In other words, Example 1 : Compute the following determinants : (a) (b) (c) (d) Solutions : (a) = 18 − (–10) = 28 (b) = – =0 (c) = + ( (a + ib) (a − ib) = ) "
+  },
+  {
+    "pageNumber": 3,
+    "text": "7 Determinants 1.3 DETERMINANTS OF ORDER 3 Consider the system of Linear Equations : x + y + z = ……………….. (1) x + y + z = ..……………….. (2) x + y + z = ……………….. (3) Where aij C ( 1 ≤ i, j ≤ 3) and , , , C Eliminating x and y from these equation we obtain We can get the value of z if the expression – – – The expression on the L.H.S. is denoted by and is called a determinant of order 3, it has 3 rows, 3 columns and is a complex number. Definition : A determinant of order 3 is written as where aij C (1 ≤ i, j ≤ 3). It denotes the complex number + Note that we can write = + = – – = – +"
+  },
+  {
+    "pageNumber": 4,
+    "text": "8 Algebra - I Where is written in the last form, we say that it has been expanded along the first row. Similarly, the expansion of along the second row is, = + – and the expansion of along the third row is, = + − We now define a determinant of order 1. Definition : Let a A determinant of order 1 is denoted by |a| and its value is a. Example 2 : Evaluate the following determinants by expanding along the first row. (a) (b) (c) (d) Solutions: (a) = 2 5 +( 3) = 2(–2 = 2( = 64 + 35 – = 2 0 +1 (c) = x y + z = x (8 12) – y (6 6) + z(4 6) = 6x 2z (d) = 1 a + bc = a – a = a – = ab (b a) + bc (c b) + ca (a c)"
+  },
+  {
+    "pageNumber": 5,
+    "text": "9 Determinants Check Your Progress – 1 1. Compute the following determinants : (a) (b) 4. Evaluate the following determinants : (a) (b) 5. Show that = abc + 2fgh – a – b – c 1.4 PROPERTIES OF DETERMINANTS Before studying some properties of determinants, we first introduce the concept of minors and cofactors in evaluating determinants. Minors and Cofactors Definition : If is a determinant, then the minor Mij of the element aij is the determinant obtained by deleting ith row and jth column of . For instance, if = then M21 = and"
+  },
+  {
+    "pageNumber": 6,
+    "text": "10 Algebra - I M32 = Recall that = – = – Similarly, the expansion of along second and third rows can be written as = + and = – respectively. Definition : The cofactor Cij of the element aij in the determinant is defined to be (–1)i+j Mij, where Mij is the minor of the element aij. That is, Cij = (–1)i+j Mij Note that, if = then = + = + = + We can similarly write expansion of along the three columns : = + = + = + Thus, the sum of the elements of any row or column of multiplied by their corresponding cofactors is equal to . Example 3 : Write down the minor and cofactors of each element of the determinant Solution: Hence, = M11 = |5| = 5 M12 = |2| = 2 M21 = |–1| = –1 M22 = |3| = 3"
+  },
+  {
+    "pageNumber": 7,
+    "text": "11 Determinants C11 + (–1)1+1 M11 = (–1)25 = 5 C12 + (–1)1+2 M12 = –2 C21 + (–1)2+1 M21 = (–1)3(–1) = 1 C22 + (–1)2+2 M22 = (–1)4(3) = 3 Properties of Determinants The properties of determinants that we will introduce in this section will help us to simplify their evaluation. 1. Reflection Property The determinant remains unaltered if its rows are changed into columns and the columns into rows. 2. All Zero Property If all the elements of a row(column) are zero. Then the determinant is zero. 3. Proportionality (Repetition) Property If the elements of a row(column) are proportional (identical) to the element of the some other row (column), then the determinant is zero. 4. Switching Property The interchange of any two rows (columns) of the determinant changes its sign. 5. Scalar Multiple Property If all the elements of a row (column) of a determinant are multiplied by a non- zero constant, then the determinant gets multiplied by the same constant. 6. Sum Property = + 7. Property of Invariance = This is, a determinant remains unaltered by adding to a row(column) k times some different row (column). 8. Triangle Property If all the elements of a determinant above or below the main diagonal consists of zerox, then the determinant is equal to the product of diagonal elements."
+  },
+  {
+    "pageNumber": 8,
+    "text": "12 Algebra - I That is, = = Note that from now onwards we shall denote the ith row of a determinant by Ri and its ith column by Ci. Example 4 : Evaluate the determinant Solution : Applying R3 → R3 – R2 , and R2 → R2 – R1 , we obtain Applying R2 → R2 R2 , we obtain Expanding along C1, we get ( 1) 3+1(1) = 39 6 = 45. Example 5 : Show that =(b a) (c a)(c b) Solution : By applying R2 → R2 – R1 , and R3 → R3 – R1 we get, = Taking (b–a) common from R2 and (c–a) common from R3, we get (b – a) (c – a) Expanding along C1, we get (b – a) (c – a) = (b – a) (c –a)[(c + a) – (b + a)] = (b – a)(c – a)(c – b)"
+  },
+  {
+    "pageNumber": 9,
+    "text": "13 Determinants Example 6 : Evaluate the determinant where ω is a cube root of unity. Solution : 1 + + = (By C1 → C1 C2 + C3) = ( = 0) = 0 [ C1 consists of all zero entries]. Example 7 : Show that = 2 Solution : Denote the determinant on the L.H.S. by . Then applying C1 → C1 + C2 + C3 we get = Taking 2 common from C1 and applying C2 → C2 – C1, and C3 → C3 – C1, we get = 2 – – – Applying C1 → C2 + C2 C3 and taking (–1) common from both C2 and C2, we get = 2"
+  },
+  {
+    "pageNumber": 10,
+    "text": "14 Algebra - I Example 8 Show that = = ( 2 Solution : = ( By applying C1 → C1 + C2 C3) = = (By applying R2→ R2 R1, R3→ R3 R1) = (Expanding along C1) = (taking (1– a) common from C1 and C2) = = ( Example 9 : Show that = = 4 Solution : Taking a, b, and c common four C1, C2 and C3 respectively, we get = abc = Applying C1 → C1 + C2 and C1 → C2 + C3 , we get = Expanding along C1, we get = Taking a, b and c common from R1, R2, R3 respectively, we get."
+  },
+  {
+    "pageNumber": 11,
+    "text": "15 Determinants Example 10 : Show that = Solution : We shall first change the form of this determinant by multiplying R1, R2 and R3 by a, b and c respectively. Then Taking a, b and c common from C1, C2 and C3 respectively, we get Taking 2 common from R1 and applying R1 → R2 – R1 and R3 → R3 – R1 , we get 2 Applying R1 → R1 + R2 + R3 we get 2 Expanding the determinant along R1 we get 2 + 2 = 2 ) +2 = 4 Check Your Progress – 2 1. Show that = ( b– a)(c – a)(c – b) (a + b + c) 2. Show that = xyz (y – x) (z – x)( z – y)"
+  },
+  {
+    "pageNumber": 12,
+    "text": "16 Algebra - I 3. Show that = 4 abc 4. Show that = abc (1 + + ) 1.5 APPLICATION OF DETERMINANTS We first study application of determinants in finding area of a triangle. Area of Triangle We begin by recalling that the area of the triangle with vertices A (x1 y1),B (x2 y2), and C(x3 y3), is given by the expression | x1 (y2 – y3) + x2 (y3 – y1) + x3 (y1– y2) | The expression within the modulus sign is nothing but the determinant Thus, the area of triangle with vertices A( , ), B( , ), and C( , ) is given by Corollary : The three points A( lie on a straight line if and only if = 0 Example 11 : Using determinants, find the area of the triangle whose vertices are (a) A(1, 4) , B(2,3) and C(–5,–3) (b) A(–2,4), B(2,–6) and C(5,4) Solution : Area of ABC ="
+  },
+  {
+    "pageNumber": 13,
+    "text": "17 Determinants Area of ABC = | = |70| = square units Example 12 : Show that the points (a, b+c), (b, c+a) and (c, a + b) are collinear. denote the area of the triangle formed by the given points. 1 2 1 1 | 2 1 2 4 0 | 2 5 6 4 0 k k k k k 2 2 1 1 1 1 (using C C + C ) 2 1 a a b c b a c a c a a b = 0. ( C1 and C2 are proportional) the given points are collinear. Cramer’s Rule for Solving System of Linear Equation’s Consider a system of 3 linear equations in 2 unknowns : + + = + + = ……(1) + + = A Solution of this system is a set of values of x, y, z which make each of three equations true. A system of equations that has one or more solutions is called consistent. A system of equation that has no solution is called inconsistent. If = 0 in (1), the system is said to be homogeneous system of equations. If atleast one of the system is said to be non homogeneous system of equations."
+  },
+  {
+    "pageNumber": 14,
+    "text": "18 Algebra - I Let = Consider x Using the scalar multiple property we can absorb x in the first column of , that is, x Applying C1→ C1 yC2+ z C3, we get x = = = Note that the determinant can be obtained from on the R.H.S. of the system of linear equations that is, by . If ≠ 0, then x =x . Similarly, we can show that if ≠ 0, then y =y and Z =z , when Where y = and z = . This method of solving a system of linear equation is known as Cramer’s Rule. It must be noted that if = 0 and one of x = y = z = 0, then the system has infinite number of solutions and if = 0 and one of x , y , z is non-zero, the system has no solution i.e., it is inconsistent. Example 13 : Solve the following system of linear equation using Cramer’s rule x + 2 y + 3 z = 6 2x + 4 y + z = 7 3x + 2 y + 9z = 14 Solution : We first evaluate , where ="
+  },
+  {
+    "pageNumber": 15,
+    "text": "19 Determinants Applying R2→ R2 R1, and R3→ R3 3R1, we get = = – 20 (expanding along C1) As ≠ 0, the given system of linear equations has a unique solution. Next we evaluate x , y and z We have = Applying R2→ R2 2R1, and R3→ R3 R1, we get = = – 20 (expanding along C2) = [Applying R2→ R2 2R1, and R3→ R3 3R1] = – 20 [expanding along C1] and = = Applying R2→ R2 2R1, and R3→ R3 3R1] = – 20 [expanding along C1] Applying Cramer’s rule, we get Remark : If in (1), then then the only solution of the system of linear homogeneous equations. = 0 = 0 = 0 ……(2) is x = 0, y = 0, z = 0. This is called the trivial solution of the system of equation (2). If the system (2) has infinite number of solutions."
+  },
+  {
+    "pageNumber": 16,
+    "text": "20 Algebra - I Example 14 : Solve the system of linear homogeneous equation : 2x – y + 3z = 0, x + 5y – 7z = 0, x – 6y + 10 z = 0 Solution : We first evaluate = – 20 (expanding along C1) = 0 (because R1 and R2 are proportional) Therefore, the given system of linear homogeneous equations has an infinite number of solutions. Let us find these solutions. We can rewrite the first two equations as : 2x – y = 3z x + 5y = 7z …… (1) Now, we have = = 10 – (–1) = 11. As the system of equation in (1) has a unique solution. We have = = –15z –(–7z) = – 8z and = = 14z – (–3z) = 17z By Cramer’s Rule, x = = = z and y = = = z. We now check that this solution satisfies the last equation. We have x 6y + 10z = = 6 Therefore, the infinite number of the given system of equations are given by"
+  },
+  {
+    "pageNumber": 17,
+    "text": "21 Determinants Check Your Progress – 3 1. Using determinants find the area of the triangle whose vertices are : (a) (1,2), ( 2,3) and ( 3, 4) (b) ( 3, 5), (3, 6) and (7,2) 2. Using determinants show that ( 1,1), ( 3, 2) and ( 5, 5) are collinear. 3. Find the area of the triangle with vertices at ( k + 1, 2k), (k, 2 2k) and ( 4 k, 6 2k). For what values of k these points are collinear ? 4. Solve the following system of linear equations using Cramer’s rule. (a) x + 2 y – z = 1, 3x + 8y + 2 z = 28, 4x + 9y + z = 14 (b) x + y = 0, y + z = 1, z + x = 3 5. Solve the following system of homogeneous linear equations : 2x – y + z = 0, 3x + 2y – z = 0, x + 4y +3z = 0. 1.6 ANSWERS TO CHECK YOUR PROGRESS Check Your Progress – 1 (b) = ab – (c + id) (c id) = ab – c d2 (c) = (n + 1) (n 1) – n2 = n2 1 – n2 = 1 = (a (c = ad – ad – ad = ad ( ) – bc ( ) = (ad – bc) ( )"
+  },
+  {
+    "pageNumber": 18,
+    "text": "22 Algebra - I 4. (a) = 2 – (– 1) = 2 (0 – 1) – (8 – 1) + 5(4 – 0) = – 2+ 7 + 20 = 25 (b) = 5 – 3 = 5 (0 – 2) – 3(6 – 1) + 8(4 – 0) = – 10 – 15 + 32 = 7 5. = a + g = a(bc – = abc – a = abc + 2fgh – a Check Your Progress 2 1. = (Applying C2→ C2 C1 and C3→ C3 –C1) = (b– a) (c– a) = (b– a)(c– a) = (b– a) (c– a)( – – = (b– a) (c– a)[( = (b– a)(c– a) [(c– b)(c+b)+ (c–b)a] (taking (b – a common form C2 & (c– a) common from C3)"
+  },
+  {
+    "pageNumber": 19,
+    "text": "23 Determinants 2. Taking x, y and z common from C1, C2 and C3 respectively, we get (Applying C2→ C2 C1, and C3→ C3 –C1) we get Taking (y – x) common from C2 and (z– x) from C2, we get and (z– x) from C3, we get = xyz (y – x) (z – x) Expanding along R1, we get = xyz (y – x)(z – x) = xyz (y – x) (z–x) (z+ x– y– ) = xyz (y – x) (z – x) (z – y) 3. Let = Applying R1→ R1 R2 – R3, we get = = – 2 (by the scalar multiple property) Applying R2→ R2 R1, and , R3→ R3 R1, we get = Expanding along the first column, we get = – 2 = – 2(–abc – abc) = 4abc."
+  },
+  {
+    "pageNumber": 20,
+    "text": "24 Algebra - I 4. We take a, b and c common from C1, C2 and C3 respectively, to obtain Applying C1→ C1 + C2+ C3, we get Expanding along C1, we get Check Your Progress - 3 1. (a) = – 1 = 1 (By applying R2→ R2 – R1 and R3→ R3 – R1 = (Expanding along C3) = = 11 square units"
+  },
+  {
+    "pageNumber": 21,
+    "text": "25 Determinants = – – = (By applying R2→ R2 – R1 and R3→ R3 – R1 ) = = × 92 =46 square units 2. = = (By applying R2→ R2 – R1 and R3→ R3 – R1 ) = 12 – 12 = 0 the given points are collinear. 1 2 1 1 3. Area of triangle | 2 2 1 | 2 4 6 2 1 k k k k k k 1 2 1 1 | 2 1 2 4 0 | 2 5 6 4 0 k k k k k 1 1 = |4k2 + 2k –2| These points are collinear if i.e., if |4k2 + 2k –2| = 0 i.e., if 2(2k – 1)(k + 1) = 0 i.e., if k = –1,"
+  },
+  {
+    "pageNumber": 22,
+    "text": "26 Algebra - I 4. (a) We first evaluate = [Applying C2→ C2 – 2C1 and C3→ C3 + C1 ] = 10 – 5 = 5 (expanding along R1) As 0, the given system of equation has a unique solution. We shall now evaluate , . We have = = = – (expanding along C3) = –130 = = = – (expanding along R1) = 65 = = (Applying C2→ C2 – 2C1 and C3→ C3 + C1) = 5 (expanding along R1) Hence by Cramer’s Rule (b) Here, = = [Applying C2→ C2 – C1] = 2 (Expanding along R1) Since , the given system has unique solution, (By applying R2→ R2 – 2R1 and R3→ R3 + R1 we get) (By applying C2→ C2 –2C1 and C3→ C3 + C1 )"
+  },
+  {
+    "pageNumber": 23,
+    "text": "27 Determinants Now, = = 2 = = – 2 = = 4 Hence by Cramer’s Rule 5. Here, = = (Applying R2→ R2 + R1 and R3→ R3 – 3R1) = 35 + 5 (expanding along C3) = 40 Since 0, the given system has a unique solution, and the trivial solution x = y = z = 0 is the only solution. In fact, x = y= z = 0. = = – (1 – 3) = 2 = = (1 – 3) =– 2 = = = 3 + 1 = 4"
+  },
+  {
+    "pageNumber": 24,
+    "text": "28 Algebra - I 1.7 SUMMARY In this unit, first of all, the definitions and the notations for determinants of order 2 and 3 are given. In sections 1.2 and 1.3 respectively, a number of examples for finding the value of a determinant, are included. Next, properties of determinants are stated. In section 1.4, a number of examples illustrate how evaluation of a determinant can be simplified using these properties. Finally, in section 1.5, applications of determinants in finding areas of triangles and in solving system of linear equations are explained. Answers/Solutions to questions/problems/exercises given in various sections of the unit are available in section 1.6."
+  },
+  {
+    "pageNumber": 25,
+    "text": ""
+  }
+]

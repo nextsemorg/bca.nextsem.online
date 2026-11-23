@@ -161,6 +161,14 @@ export default function HomeClient() {
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          <Link
+            href={`/ai-pdf-reader?file=${encodeURIComponent(item.path)}&title=${encodeURIComponent(item.name)}`}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-500 hover:to-sky-400 text-white font-bold text-xs font-mono transition-transform active:scale-95 shadow-sm"
+            title="Interactive Step-by-Step AI Tutor with Auto-Turns"
+          >
+            <Sparkles size={12} className="text-yellow-300 animate-pulse" />
+            <span>Study with NextSem AI</span>
+          </Link>
           <a
             href={item.path}
             target="_blank"
