@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" width="160" height="180">
+  <defs>
+    <linearGradient id="nsCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1328"/>
+      <stop offset="100%" stop-color="#060c18"/>
+    </linearGradient>
+    <linearGradient id="nsGreenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#04AA6D"/>
+    </linearGradient>
+    <filter id="nsGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#04AA6D" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Container Box with Rounded Corners (Electric Blue Border matching official NextSem logo) -->
+  <rect x="4" y="4" width="152" height="172" rx="32" fill="url(#nsCardGrad)" stroke="#2563eb" stroke-width="4.5" stroke-opacity="0.95"/>
+
+  <!-- Inner Ambient Border -->
+  <rect x="10" y="10" width="140" height="160" rx="26" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.25"/>
+
+  <!-- Official BOLD N (Emerald Green with Glow) -->
+  <path d="M 32 105 V 35 L 72 105 V 35" 
+        fill="none" 
+        stroke="url(#nsGreenGrad)" 
+        stroke-width="16" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        filter="url(#nsGlow)"/>
+
+  <!-- Official BOLD S (Crisp Pure White) -->
+  <path d="M 128 47 C 128 33, 92 33, 92 51 C 92 70, 128 70, 128 89 C 128 105, 92 105, 92 91" 
+        fill="none" 
+        stroke="#FFFFFF" 
+        stroke-width="16" 
+        stroke-linecap="round"/>
+
+  <!-- Divider Pill Accent -->
+  <rect x="36" y="124" width="88" height="2" rx="1" fill="#38bdf8" opacity="0.4"/>
+
+  <!-- "BCA" Clean Text Directly Below NS Logo -->
+  <text x="80" y="156" 
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" 
+        font-size="24" 
+        font-weight="900" 
+        letter-spacing="5" 
+        text-anchor="middle" 
+        fill="#FFFFFF">
+    BCA
+  </text>
+</svg>

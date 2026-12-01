@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCA Portal (https://bca.nextsem.online/) — Local Master Sitemap & Route Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0e12;
+      --card-bg: #14161d;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent-blue: #38bdf8;
+      --accent-purple: #a855f7;
+      --accent-emerald: #10b981;
+      --accent-amber: #f59e0b;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      padding: 2.5rem 1.5rem;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--card-border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent-blue);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.25rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      color: #ffffff;
+    }
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 800px;
+    }
+    .server-status {
+      margin-top: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.85rem;
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .status-pill {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: #34d399;
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+    }
+    .status-pill a {
+      color: inherit;
+      text-decoration: underline;
+    }
+    .section-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin: 2.5rem 0 1.25rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: #ffffff;
+    }
+    .section-title .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+    .card:hover {
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    }
+    .card-top {
+      margin-bottom: 0.75rem;
+    }
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .card-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+    .card-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      font-family: 'JetBrains Mono', monospace;
+      white-space: nowrap;
+    }
+    .tag-blue { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
+    .tag-purple { background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+    .tag-emerald { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+    .tag-amber { background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.3); }
+    .card-url {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent-blue);
+      margin-bottom: 0.6rem;
+      word-break: break-all;
+    }
+    .card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .card-footer {
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+    .btn-link:hover {
+      background: var(--accent-purple);
+      color: #ffffff;
+    }
+    .btn-live {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.75rem;
+    }
+    .btn-live:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .stat-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1rem;
+    }
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+    .stat-value {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin-top: 0.25rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">NextSem Academy • Architecture Map</div>
+      <h1>BCA Portal Local Route Sitemap &amp; Action Directory</h1>
+      <p class="subtitle">Complete catalog of every public route, feature module, and study resource available on <strong>https://bca.nextsem.online/</strong> with exact functional roles and live local test links.</p>
+      
+      <div class="server-status">
+        <div class="status-pill">
+          <span>● Local Port 3001 Active:</span>
+          <a href="http://localhost:3001" target="_blank">http://localhost:3001/</a>
+        </div>
+        <div class="status-pill" style="background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); color: #38bdf8;">
+          <span>🌐 Production Domain:</span>
+          <a href="https://bca.nextsem.online" target="_blank">https://bca.nextsem.online/</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- KEY STATS -->
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Core System Sections</div>
+        <div class="stat-value">6 Primary Pillars</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Course Textbooks</div>
+        <div class="stat-value">124 Official Units</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Calculus Workbooks</div>
+        <div class="stat-value">Units 1 to 4 Ready</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">BCA Semesters</div>
+        <div class="stat-value">Sem 1 to Sem 6 Covered</div>
+      </div>
+    </div>
+
+    <!-- 1. CORE LANDING & ACADEMIC HUB -->
+    <div class="section-title">
+      <span class="dot" style="background: #38bdf8;"></span>
+      <span>1. Academic Hub, Textbook Catalogs &amp; Assignments</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCA Home Portal</h3>
+            <span class="card-tag tag-blue">Landing</span>
+          </div>
+          <div class="card-url">/</div>
+          <p class="card-desc">Central gateway featuring quick study resource links, live keyword search, 6-semester tabbed textbook explorer, and PDF reading drawer.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/" target="_blank" class="btn-live">bca.nextsem.online/</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Revised BCA_NEW</h3>
+            <span class="card-tag tag-blue">Revised 2024</span>
+          </div>
+          <div class="card-url">/ignou-bca_new-2024/</div>
+          <p class="card-desc">Official IGNOU Revised BCA_NEW (2024-2025) curriculum portal with semester-wise subjects, syllabus updates, and textbooks.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/ignou-bca_new-2024/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/ignou-bca_new-2024/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCA-2022 Scheme</h3>
+            <span class="card-tag tag-amber">2022 Syllabus</span>
+          </div>
+          <div class="card-url">/bca-2022/</div>
+          <p class="card-desc">Dedicated, clean archive workspace for students enrolled under the IGNOU BCA 2022 curriculum scheme.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca-2022/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca-2022/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Solved Assignments Directory</h3>
+            <span class="card-tag tag-purple">Assignments</span>
+          </div>
+          <div class="card-url">/assignments/</div>
+          <p class="card-desc">Repository of official IGNOU assignment solutions across semesters 1–6, including lab code, output screenshots, and assignment files.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/assignments/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/assignments/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCSL-013 Solved Practical Lab</h3>
+            <span class="card-tag tag-purple">Lab Files</span>
+          </div>
+          <div class="card-url">/assignments/semester-1/bcsl-013/</div>
+          <p class="card-desc">Complete Semester 1 Linux and Office Tools lab solutions with direct code snippets, command line outputs, and submission notes.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/assignments/semester-1/bcsl-013/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/assignments/semester-1/bcsl-013/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCS-012 Calculus Laser Workbooks</h3>
+            <span class="card-tag tag-amber">Exam Pass</span>
+          </div>
+          <div class="card-url">/exam-pass/</div>
+          <p class="card-desc">Units 1 to 4 printable exam revision workbooks (Differential Calculus, Integral Calculus, Limits, Sequences) with marking schemes.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/exam-pass/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/exam-pass/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Semester 1: BCS-011, BCS-012</h3>
+            <span class="card-tag tag-emerald">Semester 1</span>
+          </div>
+          <div class="card-url">/bca/1/</div>
+          <p class="card-desc">Dedicated dashboard for Semester 1 subjects (BCS-011 Computer Basics, BCS-012 Mathematics, BCSL-013 Lab) with all unit PDFs.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/1/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/1/" target="_blank" class="btn-live">bca.nextsem.online/bca/1/</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Semester 2: MCS-011, MCS-012</h3>
+            <span class="card-tag tag-emerald">Semester 2</span>
+          </div>
+          <div class="card-url">/bca/2/</div>
+          <p class="card-desc">Dedicated dashboard for Semester 2 subjects (MCS-011 C &amp; Data Structures, MCS-012 Architecture, MCS-013 Discrete Math, MCS-015, BCSL-021/022).</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/2/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/2/" target="_blank" class="btn-live">bca.nextsem.online/bca/2/</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Semester 3: MCS-014, MCS-021</h3>
+            <span class="card-tag tag-emerald">Semester 3</span>
+          </div>
+          <div class="card-url">/bca/3/</div>
+          <p class="card-desc">Dedicated dashboard for Semester 3 subjects (MCS-014 Systems Analysis, MCS-021 C &amp; Data Structures, MCS-023 Database, BCSL-032/033/034).</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/3/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/3/" target="_blank" class="btn-live">bca.nextsem.online/bca/3/</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 2. PRACTICAL CODING LABS & 3-YEAR TRACKS -->
+    <div class="section-title">
+      <span class="dot" style="background: #a855f7;"></span>
+      <span>2. Practical Labs &amp; Career Training Tracks</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCA Practical Portal Hub</h3>
+            <span class="card-tag tag-purple">Hands-On</span>
+          </div>
+          <div class="card-url">/bca/practical/</div>
+          <p class="card-desc">3-Year job-oriented practical training curriculum spanning 6 semesters, 4 industry tracks (Web, .NET, Systems, Cloud), and daily lab challenges.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/practical/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/practical/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Practical Lab How-It-Works</h3>
+            <span class="card-tag tag-purple">Guide</span>
+          </div>
+          <div class="card-url">/bca/practical/how-it-works/</div>
+          <p class="card-desc">Step-by-step visual guide on setting up VS Code on Windows 11, running terminal commands, committing to GitHub, and earning verifiable badges.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/practical/how-it-works/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/practical/how-it-works/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Web Dev Day 1 Practical Lab</h3>
+            <span class="card-tag tag-purple">Daily Lab</span>
+          </div>
+          <div class="card-url">/bca/practical/day-1-html-setup-first-webpage/</div>
+          <p class="card-desc">Interactive day-by-day practical coding lab with live editor, terminal test runner, and instant task completion validator.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/practical/day-1-html-setup-first-webpage/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/practical/day-1-html-setup-first-webpage/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Interactive Code Playground</h3>
+            <span class="card-tag tag-emerald">Sandbox</span>
+          </div>
+          <div class="card-url">/playground/</div>
+          <p class="card-desc">In-browser code editor and logic testbed for experimenting with HTML, CSS, JavaScript, and algorithms without any local installation.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/playground/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/playground/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 3. INTERACTIVE SUBJECT REVISION & VISUAL NOTES -->
+    <div class="section-title">
+      <span class="dot" style="background: #10b981;"></span>
+      <span>3. High-Yield Interactive Subject Notes (BCS-011)</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCS-011: Operating System Notes</h3>
+            <span class="card-tag tag-emerald">Revision</span>
+          </div>
+          <div class="card-url">/bca/notes/bcs-011-unit-2-operating-system/</div>
+          <p class="card-desc">Comprehensive visual notes on process management, scheduling, memory paging, and hands-on Windows 11 CMD diagnostic command labs.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/notes/bcs-011-unit-2-operating-system/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/notes/bcs-011-unit-2-operating-system/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCS-011: Programming Languages</h3>
+            <span class="card-tag tag-emerald">Revision</span>
+          </div>
+          <div class="card-url">/bca/notes/bcs-011-unit-3-programming-languages/</div>
+          <p class="card-desc">In-depth explanations of Grammar Quadruplets L(T,N,P,S), BNF grammar notation, syntax trees, ambiguity detection, and master quiz.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/notes/bcs-011-unit-3-programming-languages/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/notes/bcs-011-unit-3-programming-languages/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">BCS-011: Networking &amp; Internet</h3>
+            <span class="card-tag tag-emerald">Revision</span>
+          </div>
+          <div class="card-url">/bca/notes/bcs-011-block-3-unit-1-networking-and-internet/</div>
+          <p class="card-desc">Complete coverage of OSI 7-layer architecture, TCP/IP, IP addressing, DNS resolution, network hardware, and ping/tracert terminal simulator.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/notes/bcs-011-block-3-unit-1-networking-and-internet/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/notes/bcs-011-block-3-unit-1-networking-and-internet/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Semmy AI Chatbot Tutor</h3>
+            <span class="card-tag tag-blue">AI Assistant</span>
+          </div>
+          <div class="card-url">/bca/semmy-ai/</div>
+          <p class="card-desc">Contextual AI study companion that answers IGNOU BCA syllabus doubts, generates solved assignments examples, and clarifies code.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/bca/semmy-ai/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/bca/semmy-ai/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 4. UTILITIES & INSTITUTIONAL PAGES -->
+    <div class="section-title">
+      <span class="dot" style="background: #f59e0b;"></span>
+      <span>4. Platform Utilities, User Dashboard &amp; Policy Pages</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">User Profile &amp; Dashboard</h3>
+            <span class="card-tag tag-blue">Personal</span>
+          </div>
+          <div class="card-url">/profile/</div>
+          <p class="card-desc">Tracks completed practical days, solved assignments, earned XP, skill badges, and personalized study bookmarks.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/profile/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/profile/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Live Interactive Sitemap</h3>
+            <span class="card-tag tag-purple">Navigation</span>
+          </div>
+          <div class="card-url">/sitemap/</div>
+          <p class="card-desc">In-app searchable visual index of all portal links with category filters, tags, and direct jump buttons.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/sitemap/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/sitemap/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">About NextSem Academy</h3>
+            <span class="card-tag tag-amber">About</span>
+          </div>
+          <div class="card-url">/about/</div>
+          <p class="card-desc">Platform background, educational philosophy, practical-first pedagogy, and founder credentials.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/about/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/about/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <div class="card-header">
+            <h3 class="card-title">Privacy Policy &amp; Terms</h3>
+            <span class="card-tag tag-amber">Legal</span>
+          </div>
+          <div class="card-url">/privacy/ • /terms/</div>
+          <p class="card-desc">Student data protection standards, cookie policies, and acceptable platform use regulations.</p>
+        </div>
+        <div class="card-footer">
+          <a href="http://localhost:3001/privacy/" target="_blank" class="btn-link">Open Local ➔</a>
+          <a href="https://bca.nextsem.online/privacy/" target="_blank" class="btn-live">Live Link</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</body>
+</html>

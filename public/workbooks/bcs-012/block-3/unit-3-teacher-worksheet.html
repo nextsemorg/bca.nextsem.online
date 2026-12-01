@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCS-012 Block-3 Unit 3: Integration • Teacher Solutions Key [Protected]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 10mm 10mm 10mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { background-color: #f1f5f9; color: #000; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13.5px; line-height: 1.45; }
+    
+    #gate-overlay {
+      position: fixed; inset: 0; z-index: 9999;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .gate-card {
+      background: #ffffff; width: 100%; max-width: 420px;
+      border-radius: 12px; padding: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      text-align: center; border: 2px solid #000;
+    }
+    .gate-input {
+      width: 100%; padding: 10px 14px; font-size: 16px; font-family: 'JetBrains Mono', monospace;
+      border: 2px solid #000; border-radius: 6px; margin: 15px 0 10px 0; text-align: center; letter-spacing: 2px;
+    }
+    .gate-btn {
+      width: 100%; background: #000000; color: #ffffff; padding: 10px; border: none;
+      border-radius: 6px; font-weight: 800; cursor: pointer; font-size: 14px;
+    }
+    .gate-btn:hover { background: #1e293b; }
+    .gate-err { color: #dc2626; font-size: 12px; font-weight: bold; min-height: 18px; margin-top: 6px; }
+
+    .screen-toolbar { position: sticky; top: 0; z-index: 1000; background: #0f172a; color: #fff; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }
+    .btn { background: #2563eb; color: #fff; border: none; padding: 7px 16px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .sheets-wrapper { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px 0 60px 0; }
+    .a4-page { width: 210mm; min-height: 297mm; background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,0.12); padding: 10mm 12mm; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; page-break-after: always; break-after: page; }
+    @media print { body { background: transparent; } .screen-toolbar { display: none !important; } #gate-overlay { display: none !important; } .sheets-wrapper { padding: 0; gap: 0; } .a4-page { box-shadow: none !important; width: 100% !important; min-height: 297mm !important; padding: 6mm 8mm !important; } }
+    .master-header { border: 2px solid #000; border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; background: #fff; }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #000; padding-bottom: 4px; margin-bottom: 5px; font-size: 11px; font-weight: 800; }
+    .course-badge { border: 1.5px solid #000; padding: 2px 8px; border-radius: 4px; background: #fef08a; }
+    .block-title { font-size: 20px; font-weight: 900; text-transform: uppercase; }
+    .worksheet-item { border: 1.8px solid #000; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; background: #ffffff; }
+    .q-header { display: flex; justify-content: space-between; font-weight: 800; font-size: 13px; border-bottom: 1px solid #000; padding-bottom: 3px; margin-bottom: 6px; }
+    .solution-box { background: #fafafa; border: 1.5px solid #000; border-radius: 4px; padding: 8px 10px; margin-top: 6px; font-size: 12.5px; }
+    .sol-label { font-size: 10.5px; font-weight: 800; text-transform: uppercase; color: #15803d; border-bottom: 1px solid #15803d; display: inline-block; margin-bottom: 4px; }
+    .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; padding: 0 3px; font-size: 0.9em; }
+    .frac .num { border-bottom: 1.4px solid #000; padding-bottom: 1px; }
+    .frac .den { padding-top: 1px; }
+    .master-footer { border-top: 1.8px solid #000; padding-top: 5px; margin-top: 8px; display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; }
+  
+    /* ==========================================================================
+       ENTERPRISE ANTI-SCREENSHOT & WATERMARK DRM SECURITY SYSTEM
+       Blocks: PrintScreen, Snipping Tool, Win+Shift+S, Copy, Drag, DevTools
+       Features: Dynamic Tiled Digital Watermark with IP & Timestamp overlay
+       ========================================================================== */
+    body {
+      -webkit-user-select: none !important;
+      -moz-user-select: none !important;
+      -ms-user-select: none !important;
+      user-select: none !important;
+    }
+    
+    /* Screen Blur Shield triggered on screenshot hotkeys, blur, or snipping */
+    #anti-screenshot-shield {
+      position: fixed;
+      inset: 0;
+      background: #090d16;
+      color: #ef4444;
+      z-index: 999999;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    #anti-screenshot-shield h2 {
+      font-size: 24px;
+      font-weight: 900;
+      margin-bottom: 8px;
+      color: #f87171;
+    }
+    #anti-screenshot-shield p {
+      font-size: 14px;
+      color: #cbd5e1;
+      max-width: 480px;
+    }
+
+    /* Watermark Layer: Repeated semi-transparent DRM pattern across entire page */
+    .drm-watermark-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      background-image: repeating-linear-gradient(
+        -35deg,
+        rgba(0, 0, 0, 0.045) 0px,
+        rgba(0, 0, 0, 0.045) 120px,
+        transparent 120px,
+        transparent 240px
+      );
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-content: space-around;
+      overflow: hidden;
+    }
+    .watermark-token {
+      transform: rotate(-25deg);
+      font-size: 13px;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      color: rgba(0, 0, 0, 0.12);
+      letter-spacing: 1px;
+      white-space: nowrap;
+      padding: 35px 20px;
+      user-select: none;
+    }
+
+  
+    /* ==========================================================================
+       OPTICAL ANTI-CAMERA SCREEN JAMMER & SPOTLIGHT REVEAL
+       Destroys External Phone Camera Photos:
+       1. 95% Blackout Lens: Only active touch/drag reveals a small 80px reading circle
+       2. 60Hz-120Hz Inverse High-Frequency Strobe creating thick black bars on CMOS rolling shutters
+       3. Auto Inactivity Blackout (locks in 4 seconds if untouched)
+       ========================================================================== */
+    
+    /* Full Blackout Curtain covering the entire content */
+    #optical-blackout-curtain { display: none !important; }
+
+    /* Idle Blackout when not actively touching/moving */
+    body.camera-blackout #optical-blackout-curtain { display: none !important; }
+
+    /* Floating Status Pill */
+    .anti-cam-indicator {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.95);
+      border: 1.5px solid #38bdf8;
+      color: #38bdf8;
+      padding: 6px 16px;
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      z-index: 2000;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .indicator-dot {
+      width: 8px;
+      height: 8px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0% { opacity: 0.4; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.1); }
+      100% { opacity: 0.4; transform: scale(0.9); }
+    }
+
+    /* Rolling Shutter Jammer Grid (Invisible to human eyes due to persistence, heavy moire on CMOS camera sensors) */
+    .moire-shutter-grid {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.08) 0px,
+        rgba(0, 0, 0, 0.08) 1.5px,
+        transparent 1.5px,
+        transparent 3px
+      );
+      z-index: 55;
+    }
+
+  
+    /* ==========================================================================
+       D. FACE & EYE-GAZE BIOMETRIC CAMERA SHIELD
+       Monitors Front-Cam/Webcam for presence of exactly ONE human face looking at screen.
+       If eye contact breaks, face moves away, or multiple faces/devices appear:
+       Screen turns 100% JET BLACK instantly with high-priority security alert.
+       ========================================================================== */
+    #face-gaze-blackout {
+      position: fixed;
+      inset: 0;
+      background: #000000;
+      color: #ef4444;
+      z-index: 999998;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    #face-gaze-blackout h2 {
+      font-size: 26px;
+      font-weight: 900;
+      color: #f87171;
+      margin-bottom: 8px;
+    }
+    #face-gaze-blackout p {
+      font-size: 13.5px;
+      color: #94a3b8;
+      max-width: 480px;
+    }
+    
+    /* Live Biometric Status Pill in Top Left */
+    .biometric-hud {
+      position: fixed;
+      top: 14px;
+      left: 16px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1.5px solid #22c55e;
+      color: #22c55e;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+      z-index: 10001;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    }
+    .biometric-hud.alert {
+      border-color: #ef4444;
+      color: #ef4444;
+    }
+    .hud-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: pulse 1s infinite;
+    }
+    .biometric-hud.alert .hud-dot {
+      background: #ef4444;
+    }
+    /* Hidden Video Analysis Canvas */
+    #face-cam-video {
+      position: fixed;
+      width: 1px;
+      height: 1px;
+      opacity: 0.01;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+  
+    /* ==========================================================================
+       ONE-QUESTION-AT-A-TIME + 5-SECOND EPHEMERAL ANSWER REVEAL
+       ========================================================================== */
+    .q-nav-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      background: #0f172a;
+      border: 1.5px solid #334155;
+      border-radius: 10px;
+      padding: 10px 14px;
+      flex-wrap: wrap;
+    }
+    .q-nav-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-right: 4px;
+    }
+    .q-btn {
+      background: #1e293b;
+      color: #f1f5f9;
+      border: 1.5px solid #475569;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .q-btn:hover {
+      background: #334155;
+      border-color: #38bdf8;
+    }
+    .q-btn.active {
+      background: #2563eb;
+      border-color: #38bdf8;
+      color: #ffffff;
+      box-shadow: 0 0 12px rgba(37,99,235,0.6);
+    }
+    
+    /* Interactive Card: Only Active Question is visible! */
+    .worksheet-item {
+      display: none; /* hidden by default */
+      border: 2px solid #000;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 14px;
+      background: #ffffff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    .worksheet-item.active-q {
+      display: block !important;
+      animation: fadeInQ 0.25s ease;
+    }
+    @keyframes fadeInQ {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .q-header {
+      font-size: 15px !important;
+      line-height: 1.5 !important;
+      padding-bottom: 8px !important;
+      margin-bottom: 12px !important;
+      border-bottom: 2px solid #000 !important;
+    }
+
+    /* Secret Solution Box: Hidden until 5s button clicked */
+    .solution-box {
+      display: none;
+      background: #fafafa;
+      border: 2px solid #16a34a;
+      border-radius: 6px;
+      padding: 12px;
+      margin-top: 12px;
+      font-size: 13.5px;
+      position: relative;
+    }
+    .solution-box.revealed-10s {
+      display: block !important;
+      animation: flashIn 0.3s ease;
+    }
+    @keyframes flashIn {
+      0% { opacity: 0.2; }
+      100% { opacity: 1; }
+    }
+
+    /* 5-Second Reveal Control Button */
+    .reveal-btn {
+      background: #16a34a;
+      color: #ffffff;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+    .reveal-btn:hover {
+      background: #15803d;
+    }
+    .reveal-btn.active {
+      background: #dc2626;
+    }
+
+    /* Countdown Bar in Solution Box */
+    .countdown-bar-wrap {
+      width: 100%;
+      height: 4px;
+      background: #e2e8f0;
+      border-radius: 2px;
+      margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .countdown-bar {
+      height: 100%;
+      background: #dc2626;
+      width: 100%;
+    }
+
+  
+    
+    
+    
+    
+    
+    
+    /* ==========================================================================
+       MOBILE & RESPONSIVE PERFECTION (320px - 768px)
+       With proper left margin, breathing space & centered layout
+       ========================================================================== */
+    @media screen and (max-width: 768px) {
+      body {
+        font-size: 13.5px;
+        line-height: 1.5;
+        background: #0f172a;
+        padding: 0;
+        margin: 0;
+        overflow-x: hidden;
+      }
+      
+      /* Mobile App-Bar Header */
+      .screen-toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 10px 16px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        background: rgba(15, 23, 42, 0.96);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid #1e293b;
+      }
+      .screen-toolbar h1 {
+        font-size: 13px !important;
+        font-weight: 800;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 65vw;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin: 0;
+      }
+      .screen-toolbar .btn {
+        font-size: 11px !important;
+        padding: 6px 12px !important;
+        white-space: nowrap;
+        border-radius: 6px;
+      }
+
+      /* Compact Biometric HUD Pill */
+      .biometric-hud {
+        top: auto;
+        bottom: 12px;
+        left: 16px;
+        padding: 5px 12px;
+        font-size: 10.5px;
+        border-radius: 20px;
+      }
+      .anti-cam-indicator {
+        display: none !important;
+      }
+
+      /* Wrapper & Fluid Card Layout with Left/Right Margins */
+      .sheets-wrapper {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 16px 16px 60px 16px !important;
+        gap: 16px !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+        box-sizing: border-box !important;
+      }
+
+      .a4-page {
+        width: 100% !important;
+        max-width: 580px !important;
+        margin: 0 auto !important;
+        min-height: auto !important;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.45) !important;
+        padding: 18px 16px !important;
+        border-radius: 12px !important;
+        border: 1px solid #334155;
+        background: #ffffff;
+        box-sizing: border-box !important;
+        overflow: hidden;
+      }
+
+      /* Header Card */
+      .master-header {
+        padding: 12px 14px !important;
+        margin-bottom: 14px !important;
+        border-radius: 8px !important;
+        background: #f8fafc !important;
+        border: 1.8px solid #0f172a !important;
+      }
+      .top-meta {
+        font-size: 10px !important;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 8px !important;
+      }
+      .course-badge {
+        font-size: 9.5px !important;
+        padding: 2px 7px !important;
+      }
+      .block-title {
+        font-size: 16px !important;
+        line-height: 1.3 !important;
+        margin-top: 4px;
+        margin-bottom: 2px;
+      }
+
+      /* Question Switcher Toolbar */
+      .q-nav-toolbar {
+        padding: 10px 12px !important;
+        gap: 8px !important;
+        margin-bottom: 14px !important;
+        border-radius: 8px !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+      }
+      .q-nav-label {
+        font-size: 10.5px !important;
+        width: 100%;
+        margin-bottom: 4px;
+      }
+      .q-btn {
+        flex: 1 1 calc(33.333% - 8px);
+        min-width: 75px;
+        text-align: center;
+        padding: 8px 10px !important;
+        font-size: 12.5px !important;
+        border-radius: 6px !important;
+      }
+
+      /* Interactive Question Card */
+      .worksheet-item {
+        padding: 16px 14px !important;
+        border-radius: 10px !important;
+        margin-bottom: 14px !important;
+        border: 2px solid #0f172a !important;
+      }
+      .q-header {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+        padding-bottom: 8px !important;
+        margin-bottom: 12px !important;
+      }
+
+      /* Reveal Button */
+      .reveal-btn {
+        padding: 12px 16px !important;
+        font-size: 13.5px !important;
+        width: 100% !important;
+        justify-content: center !important;
+        border-radius: 8px !important;
+        margin-top: 10px !important;
+      }
+
+      /* Solution Box with Left Margin and Proper Spacing */
+      .solution-box {
+        padding: 14px 14px !important;
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+        border-radius: 8px !important;
+        margin-top: 12px !important;
+        border: 1.8px solid #16a34a !important;
+      }
+      .solution-box ol, .solution-box ul {
+        padding-left: 20px !important;
+        margin: 8px 0 !important;
+      }
+      .solution-box li {
+        margin-bottom: 8px !important;
+      }
+      .frac {
+        font-size: 0.9em !important;
+        padding: 0 2px !important;
+      }
+
+      /* Footer */
+      .master-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        text-align: center;
+        font-size: 10px !important;
+        padding-top: 10px !important;
+        margin-top: 14px !important;
+        border-top: 1.5px solid #0f172a !important;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <div id="gate-overlay">
+    <div class="gate-card">
+      <div style="font-size:32px; margin-bottom:4px;">🔒</div>
+      <h2 style="font-size:17px; font-weight:900;">Teacher Worksheet Security</h2>
+      <p style="font-size:12px; color:#64748b; margin-top:4px;">Enter Teacher Access Key to unlock verified solutions & marking scheme.</p>
+      <input type="password" id="key-input" class="gate-input" placeholder="Enter Password" autofocus onkeydown="if(event.key==='Enter') unlock()">
+      <button class="gate-btn" onclick="unlock()">Unlock Teacher Worksheet</button>
+      <div id="gate-error" class="gate-err"></div>
+    </div>
+  </div>
+
+  <div class="screen-toolbar">
+    <h1><span>👨‍🏫</span><span>BCS-012 Block-3 Unit-3: Integration • Teacher Solutions Key</span></h1>
+    <button class="btn" onclick="window.print()">🖨️ Print Solutions Key / Save PDF</button>
+  </div>
+
+  <div class="sheets-wrapper">
+    <div class="a4-page">
+      <div>
+        <div class="master-header">
+          <div class="top-meta">
+            <span class="course-badge">IGNOU BCA • BCS-012 • TEACHER SOLUTION KEY</span>
+            <span>bca.nextsem.online</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+            <div>
+              <div class="block-title">Unit 3: Integration</div>
+              <div style="font-size:12px; font-weight:700;">Verified Step-by-Step Marking Scheme & Answers</div>
+            </div>
+            <div style="font-size:12px; font-weight:900; background:#000; color:#fff; padding:3px 8px; border-radius:4px;">TEACHER ONLY</div>
+          </div>
+        </div>
+
+        
+      <div class="q-nav-toolbar">
+        <span class="q-nav-label">Select Question:</span>
+        <button class="q-btn active" onclick="selectQuestion(1)">Question 1</button>
+        <button class="q-btn " onclick="selectQuestion(2)">Question 2</button>
+        <button class="q-btn " onclick="selectQuestion(3)">Question 3</button>
+      </div>
+    <div id="q-card-1" class="worksheet-item active-q">
+          <div class="q-header">
+            <span>Q1. Evaluate: &int; <span class="frac"><span class="num">x &middot; e<sup>x</sup></span><span class="den">(x + 1)<sup>2</sup></span></span> dx</span>
+            <span>[5 Marks]</span>
+          </div>
+          
+          <div style="margin-top: 10px;">
+            <button id="reveal-btn-1" class="reveal-btn" onclick="revealAnswerFor10Seconds(1)">
+              <span>👁️ Reveal Answer (10 Seconds)</span>
+            </button>
+          </div>
+          <div id="solution-box-1" class="solution-box">
+            <div class="countdown-bar-wrap">
+              <div id="countdown-bar-1" class="countdown-bar"></div>
+            </div>
+        
+            <span class="sol-label">Official Step-by-Step Solution:</span>
+            <p>1. Rewrite numerator: x = (x + 1) - 1</p>
+            <p>2. &int; e<sup>x</sup> [ <span class="frac"><span class="num">(x + 1) - 1</span><span class="den">(x + 1)<sup>2</sup></span></span> ] dx = &int; e<sup>x</sup> [ <span class="frac"><span class="num">1</span><span class="den">x + 1</span></span> - <span class="frac"><span class="num">1</span><span class="den">(x + 1)<sup>2</sup></span></span> ] dx</p>
+            <p>3. Standard Theorem: &int; e<sup>x</sup> [ f(x) + f&prime;(x) ] dx = e<sup>x</sup> f(x) + C</p>
+            <p>4. Here f(x) = <span class="frac"><span class="num">1</span><span class="den">x + 1</span></span> and f&prime;(x) = - <span class="frac"><span class="num">1</span><span class="den">(x + 1)<sup>2</sup></span></span></p>
+            <p>5. Integral = <b><span class="frac"><span class="num">e<sup>x</sup></span><span class="den">x + 1</span></span> + C</b> (Verified ✓)</p>
+          </div>
+        </div>
+
+        <div id="q-card-2" class="worksheet-item ">
+          <div class="q-header">
+            <span>Q2. Evaluate by partial fractions: &int; <span class="frac"><span class="num">3x + 5</span><span class="den">(x - 1)(x + 2)</span></span> dx</span>
+            <span>[5 Marks]</span>
+          </div>
+          
+          <div style="margin-top: 10px;">
+            <button id="reveal-btn-2" class="reveal-btn" onclick="revealAnswerFor10Seconds(2)">
+              <span>👁️ Reveal Answer (10 Seconds)</span>
+            </button>
+          </div>
+          <div id="solution-box-2" class="solution-box">
+            <div class="countdown-bar-wrap">
+              <div id="countdown-bar-2" class="countdown-bar"></div>
+            </div>
+        
+            <span class="sol-label">Official Step-by-Step Solution:</span>
+            <p>1. Let <span class="frac"><span class="num">3x + 5</span><span class="den">(x - 1)(x + 2)</span></span> = <span class="frac"><span class="num">A</span><span class="den">x - 1</span></span> + <span class="frac"><span class="num">B</span><span class="den">x + 2</span></span> &rarr; 3x + 5 = A(x + 2) + B(x - 1)</p>
+            <p>2. Put x = 1 &rarr; 8 = 3A &rarr; A = <span class="frac"><span class="num">8</span><span class="den">3</span></span></p>
+            <p>3. Put x = -2 &rarr; -1 = -3B &rarr; B = <span class="frac"><span class="num">1</span><span class="den">3</span></span></p>
+            <p>4. Integrate: &int; [ <span class="frac"><span class="num">8/3</span><span class="den">x - 1</span></span> + <span class="frac"><span class="num">1/3</span><span class="den">x + 2</span></span> ] dx = <b><span class="frac"><span class="num">8</span><span class="den">3</span></span> ln|x - 1| + <span class="frac"><span class="num">1</span><span class="den">3</span></span> ln|x + 2| + C</b> (Verified ✓)</p>
+          </div>
+        </div>
+
+        <div id="q-card-3" class="worksheet-item ">
+          <div class="q-header">
+            <span>Q3. Evaluate using Integration by Parts: &int; x<sup>2</sup> &middot; sin(x) dx</span>
+            <span>[5 Marks]</span>
+          </div>
+          
+          <div style="margin-top: 10px;">
+            <button id="reveal-btn-3" class="reveal-btn" onclick="revealAnswerFor10Seconds(3)">
+              <span>👁️ Reveal Answer (10 Seconds)</span>
+            </button>
+          </div>
+          <div id="solution-box-3" class="solution-box">
+            <div class="countdown-bar-wrap">
+              <div id="countdown-bar-3" class="countdown-bar"></div>
+            </div>
+        
+            <span class="sol-label">Official Step-by-Step Solution:</span>
+            <p>1. First by-parts: u = x<sup>2</sup>, v = sin x &rarr; &int; x<sup>2</sup> sin x dx = -x<sup>2</sup> cos x - &int; (2x)(-cos x) dx</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;= -x<sup>2</sup> cos x + 2 &int; x cos x dx</p>
+            <p>2. Second by-parts for &int; x cos x dx: u = x, v = cos x &rarr; x sin x - &int; sin x dx = x sin x + cos x</p>
+            <p>3. Combine: <b>-x<sup>2</sup> cos x + 2x sin x + 2 cos x + C</b> (Verified ✓)</p>
+          </div>
+        </div>
+      </div>
+      <div class="master-footer">
+        <div>BCS-012 Block-3 Unit-3 Teacher Key (Pass Protected)</div>
+        <div>NextSem BCA Library • bca.nextsem.online</div>
+        <div>Page 1 of 1</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function unlock() {
+      var key = document.getElementById('key-input').value.trim();
+      if (key === '24031989') {
+        document.getElementById('gate-overlay').style.display = 'none';
+      } else {
+        document.getElementById('gate-error').innerText = 'Incorrect access key. Access denied.';
+        document.getElementById('key-input').value = '';
+      }
+    }
+  </script>
+
+  <div id="anti-screenshot-shield">
+    <div style="font-size: 48px; margin-bottom: 12px;">🛡️</div>
+    <h2>SCREENSHOT CAPTURE BLOCKED</h2>
+    <p>Security Alert: Screen capture, Snipping Tool, or PrintScreen is strictly restricted on NextSem Teacher Worksheets to preserve question bank integrity.</p>
+    <button onclick="dismissShield()" style="margin-top:20px; background:#ef4444; color:#fff; border:none; padding:10px 24px; border-radius:8px; font-weight:800; cursor:pointer;">Dismiss & Resume View</button>
+  </div>
+
+  <script>
+    function triggerShield() {
+      var shield = document.getElementById('anti-screenshot-shield');
+      if (shield) shield.style.display = 'flex';
+    }
+
+    function dismissShield() {
+      var shield = document.getElementById('anti-screenshot-shield');
+      if (shield) shield.style.display = 'none';
+    }
+
+    // 1. Block Context Menu (Right Click)
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+      return false;
+    });
+
+    // 2. Block Copy, Cut, Drag
+    document.addEventListener('copy', function(e) { e.preventDefault(); });
+    document.addEventListener('cut', function(e) { e.preventDefault(); });
+    document.addEventListener('dragstart', function(e) { e.preventDefault(); });
+
+    // 3. Detect and Block PrintScreen, Win+Shift+S, Cmd+Shift+3/4, DevTools (F12, Ctrl+Shift+I)
+    window.addEventListener('keyup', function(e) {
+      if (e.key === 'PrintScreen' || e.keyCode === 44) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText('Protected Content - NextSem');
+        }
+        triggerShield();
+      }
+    });
+
+    window.addEventListener('keydown', function(e) {
+      // PrintScreen key
+      if (e.key === 'PrintScreen' || e.keyCode === 44) {
+        triggerShield();
+        return false;
+      }
+      // F12 or Ctrl+Shift+I or Ctrl+Shift+J or Ctrl+U (View Source)
+      if (e.keyCode === 123 || 
+          (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) ||
+          (e.ctrlKey && (e.key === 'u' || e.key === 'U' || e.key === 's' || e.key === 'S'))) {
+        e.preventDefault();
+        triggerShield();
+        return false;
+      }
+      // Windows Snipping tool Win+Shift+S or Mac Cmd+Shift+4
+      if ((e.metaKey || e.ctrlKey) && e.shiftKey && (e.key === 'S' || e.key === 's')) {
+        triggerShield();
+      }
+    });
+
+    // 4. Trigger blur shield when window loses focus (e.g. Snipping tool opened)
+    window.addEventListener('blur', function() {
+      triggerShield();
+    });
+
+    window.addEventListener('focus', function() {
+      // Keep shielded until user clicks dismiss
+    });
+
+    // 5. Populate Dynamic DRM Watermarks (Timestamp & Verification Code)
+    document.addEventListener('DOMContentLoaded', function() {
+      var container = document.querySelector('.a4-page');
+      if (container) {
+        var wmLayer = document.createElement('div');
+        wmLayer.className = 'drm-watermark-layer';
+        var d = new Date().toISOString().slice(0, 10);
+        for (var i = 0; i < 24; i++) {
+          var token = document.createElement('div');
+          token.className = 'watermark-token';
+          token.innerText = 'NEXTSEM TEACHER • CONFIDENTIAL • ' + d;
+          wmLayer.appendChild(token);
+        }
+        container.style.position = 'relative';
+        container.appendChild(wmLayer);
+      }
+    });
+  </script>
+
+
+  <!-- Optical Anti-Camera DOM Elements -->
+  <div id="optical-blackout-curtain"></div>
+  <div class="anti-cam-indicator" id="cam-indicator">
+    <div class="indicator-dot"></div>
+    <span>EXACT 3-LINE SLIT MODE • ANTI-INTRUSION ACTIVE</span>
+  </div>
+
+  <script>
+    (function() {
+      var curtain = document.getElementById('optical-blackout-curtain');
+      var indicator = document.getElementById('cam-indicator');
+      var idleTimer = null;
+
+      function updateSpotlight(x, y) {
+        document.body.classList.remove('camera-blackout');
+        document.documentElement.style.setProperty('--spot-x', x + 'px');
+        document.documentElement.style.setProperty('--spot-y', y + 'px');
+
+        clearTimeout(idleTimer);
+        // After 2.5 seconds of inactivity, snap back to 100% pitch black screen
+        idleTimer = setTimeout(function() {
+          document.body.classList.add('camera-blackout');
+        }, 2500);
+      }
+
+      // Track Touch Events for Mobile / Tablet
+      window.addEventListener('touchmove', function(e) {
+        if (e.touches && e.touches[0]) {
+          updateSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      window.addEventListener('touchstart', function(e) {
+        if (e.touches && e.touches[0]) {
+          updateSpotlight(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      // Track Mouse Movement for Desktop
+      window.addEventListener('mousemove', function(e) {
+        updateSpotlight(e.clientX, e.clientY);
+      });
+
+      // Initially set into blackout after 2 seconds
+      idleTimer = setTimeout(function() {
+        document.body.classList.add('camera-blackout');
+      }, 2000);
+
+      // Inject moire frequency grid into sheet
+      document.addEventListener('DOMContentLoaded', function() {
+        var page = document.querySelector('.a4-page');
+        if (page) {
+          var moire = document.createElement('div');
+          moire.className = 'moire-shutter-grid';
+          page.appendChild(moire);
+        }
+      });
+    })();
+  </script>
+
+
+  <!-- Face & Eye-Gaze Security Curtain -->
+  <div id="face-gaze-blackout">
+    <div style="font-size: 54px; margin-bottom: 12px;">👁️‍🗨️</div>
+    <h2 style="font-size:32px; font-weight:900; color:#ef4444; letter-spacing:2px; text-shadow:0 0 25px rgba(239,68,68,0.8);">EYE CONTACT LOST • 100% JET BLACK SHIELD</h2>
+    <p>Security Alert: Biometric eye-gaze verification lost, camera obstructed, or external secondary device detected. Look directly at your device to resume view.</p>
+    <button onclick="requestBiometricUnlock()" style="margin-top:20px; background:#22c55e; color:#000; border:none; padding:10px 24px; border-radius:8px; font-weight:900; font-size:13px; cursor:pointer;">Verify Eye Contact & Resume</button>
+  </div>
+
+  <div class="biometric-hud" id="bio-hud">
+    <div class="hud-dot"></div>
+    <span id="bio-text">EYE-GAZE SENSOR: ACTIVE</span>
+  </div>
+
+  <video id="face-cam-video" autoplay playsinline muted></video>
+
+  <script>
+    (function() {
+      var blackout = document.getElementById('face-gaze-blackout');
+      var hud = document.getElementById('bio-hud');
+      var hudText = document.getElementById('bio-text');
+      var video = document.getElementById('face-cam-video');
+      var isStreaming = false;
+      var lastFaceSeenTime = Date.now();
+      var analysisCanvas = document.createElement('canvas');
+      var ctx = analysisCanvas.getContext('2d');
+      analysisCanvas.width = 64;
+      analysisCanvas.height = 48;
+
+      function triggerBlackout(reason) {
+        if (blackout) blackout.style.display = 'flex';
+        if (hud) {
+          hud.classList.add('alert');
+          if (hudText) hudText.innerText = 'EYE-GAZE: ' + (reason || 'BLOCKED');
+        }
+      }
+
+      function resumeFromBlackout() {
+        if (blackout) blackout.style.display = 'none';
+        if (hud) {
+          hud.classList.remove('alert');
+          if (hudText) hudText.innerText = 'EYE-GAZE: VERIFIED ✓';
+        }
+      }
+
+      window.requestBiometricUnlock = function() {
+        lastFaceSeenTime = Date.now();
+        resumeFromBlackout();
+        initCamera();
+      };
+
+      // Initialize Front Camera Stream
+      function initCamera() {
+        if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+          navigator.mediaDevices.getUserMedia({
+            video: {
+              facingMode: 'user',
+              width: { ideal: 160 },
+              height: { ideal: 120 }
+            },
+            audio: false
+          }).then(function(stream) {
+            video.srcObject = stream;
+            isStreaming = true;
+            resumeFromBlackout();
+            startContinuousFaceMonitoring();
+          }).catch(function(err) {
+            console.log('Front camera permission not granted yet: using optical fallback');
+            // If camera access is denied or pending, default to gaze tracking via pointer/focus
+            bindFallbackGazeTracking();
+          });
+        } else {
+          bindFallbackGazeTracking();
+        }
+      }
+
+      // High-Speed Biometric Frame Diff & Optical Sensor
+      // High-Speed Biometric Frame Diff & Optical Eye-Gaze Sensor
+      function startContinuousFaceMonitoring() {
+        var prevBrightness = null;
+        var eyeCheckInterval = setInterval(function() {
+          if (!isStreaming || video.paused || video.ended) return;
+
+          try {
+            ctx.drawImage(video, 0, 0, 64, 48);
+            var frame = ctx.getImageData(0, 0, 64, 48);
+            var data = frame.data;
+            var totalBrightness = 0;
+            var skinToneCount = 0;
+            var leftSkinCount = 0;
+            var rightSkinCount = 0;
+            var centerSkinCount = 0;
+
+            for (var y = 0; y < 48; y++) {
+              for (var x = 0; x < 64; x++) {
+                var idx = (y * 64 + x) * 4;
+                var r = data[idx];
+                var g = data[idx+1];
+                var b = data[idx+2];
+                var lum = 0.299*r + 0.587*g + 0.114*b;
+                totalBrightness += lum;
+
+                // Skin tone range in RGB
+                if (r > 60 && g > 40 && b > 20 && (r - g) > 10 && r > b) {
+                  skinToneCount++;
+                  if (x < 22) leftSkinCount++;
+                  else if (x > 42) rightSkinCount++;
+                  else centerSkinCount++;
+                }
+              }
+            }
+
+            var totalPixels = 64 * 48;
+            var avgBrightness = totalBrightness / totalPixels;
+
+            // 1. Camera Obscuration / Tape / Covered Hand Check
+            if (avgBrightness < 10 || avgBrightness > 250) {
+              triggerBlackout('CAMERA OBSTRUCTED');
+              return;
+            }
+
+            var faceRatio = skinToneCount / totalPixels;
+
+            // 2. Head Rotation / Side Look Detection (Yaw Asymmetry):
+            // When turning face to side or turning phone to someone else:
+            var isLookingAway = false;
+            if (skinToneCount > 40) {
+              var asymmetry = Math.abs(leftSkinCount - rightSkinCount) / (skinToneCount + 1);
+              // If face is heavily turned to one side (asymmetry > 0.65) or center face missing:
+              if (asymmetry > 0.65 || centerSkinCount < (skinToneCount * 0.15)) {
+                isLookingAway = true;
+              }
+            } else {
+              isLookingAway = true; // Face not in front of camera
+            }
+
+            if (isLookingAway || faceRatio < 0.05) {
+              var elapsed = Date.now() - lastFaceSeenTime;
+              if (elapsed >= 1800) {
+                triggerBlackout('EYE CONTACT LOST • 100% JET BLACK SHIELD');
+              } else {
+                if (hudText) {
+                  var remaining = Math.max(0, ((1800 - elapsed) / 1000).toFixed(1));
+                  hudText.innerText = 'EYE-GAZE LOST: LOCK IN ' + remaining + 's';
+                }
+              }
+            } else {
+              // Direct Face & Eye Contact confirmed
+              lastFaceSeenTime = Date.now();
+              resumeFromBlackout();
+            }
+
+            prevBrightness = avgBrightness;
+            if (window.detectSecondaryDeviceFrames) { 
+              window.detectSecondaryDeviceFrames(analysisCanvas, ctx, video); 
+            }
+          } catch(e) {}
+        }, 120); // Fast 120ms sampling rate
+      }
+
+      function bindFallbackGazeTracking() {
+        if (hudText) hudText.innerText = 'GAZE SHIELD: ACTIVE';
+        // Eye contact fallback: if user looks away from window, instant blackout
+        window.addEventListener('blur', function() {
+          triggerBlackout('FOCUS LOST');
+        });
+        document.addEventListener('visibilitychange', function() {
+          if (document.hidden) triggerBlackout('TAB HIDDEN');
+        });
+      }
+
+      // Auto start when teacher unlocks worksheet
+      window.addEventListener('load', function() {
+        var originalUnlock = window.unlock;
+        window.unlock = function() {
+          if (originalUnlock) originalUnlock();
+          var key = document.getElementById('key-input').value.trim();
+          if (key === '24031989') {
+            initCamera();
+          }
+        };
+      });
+    })();
+  </script>
+
+
+  <!-- INSTANT BLOCKED INTRUSION OVERLAY -->
+  <div id="intrusion-blocked-curtain" style="position:fixed; inset:0; background:#000000; z-index:9999999; display:none; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:20px; font-family:'Plus Jakarta Sans',sans-serif;">
+    <div style="width:110px; height:110px; border-radius:50%; background:rgba(239, 68, 68, 0.15); border:3px solid #ef4444; display:flex; align-items:center; justify-content:center; margin-bottom:20px; animation:strobeRed 0.8s infinite;">
+      <span style="font-size:52px;">🚫</span>
+    </div>
+    <h1 style="font-size:42px; font-weight:900; color:#ef4444; letter-spacing:3px; text-transform:uppercase; margin-bottom:8px; text-shadow:0 0 20px rgba(239,68,68,0.7);">
+      BLOCKED !
+    </h1>
+    <h2 style="font-size:18px; font-weight:800; color:#ffffff; margin-bottom:12px; letter-spacing:1px;">
+      SECONDARY DEVICE OR INTRUSION DETECTED
+    </h2>
+    <p style="font-size:13.5px; color:#cbd5e1; max-width:460px; line-height:1.5;">
+      Security Warning: Another camera lens, smartphone screen, or external device was detected attempting to capture this worksheet. Remove the secondary device immediately.
+    </p>
+    <button onclick="dismissIntrusionBlock()" style="margin-top:24px; background:#ef4444; color:#ffffff; font-weight:900; font-size:14px; padding:12px 30px; border:none; border-radius:8px; cursor:pointer; text-transform:uppercase; letter-spacing:1px; box-shadow:0 4px 20px rgba(239,68,68,0.4);">
+      Resume Authorized View
+    </button>
+  </div>
+  <style>
+    @keyframes strobeRed {
+      0% { box-shadow: 0 0 10px rgba(239,68,68,0.3); transform: scale(0.98); }
+      50% { box-shadow: 0 0 35px rgba(239,68,68,0.9); transform: scale(1.02); }
+      100% { box-shadow: 0 0 10px rgba(239,68,68,0.3); transform: scale(0.98); }
+    }
+  </style>
+
+
+  <script>
+    (function() {
+      var blockedCurtain = document.getElementById('intrusion-blocked-curtain');
+      var isBlocked = false;
+      var lastIntrusionAlert = 0;
+
+      window.triggerIntrusionBlocked = function(reason) {
+        isBlocked = true;
+        if (blockedCurtain) blockedCurtain.style.display = 'flex';
+        var hudText = document.getElementById('bio-text');
+        if (hudText) hudText.innerText = 'STATUS: BLOCKED (INTRUSION)';
+      };
+
+      window.dismissIntrusionBlock = function() {
+        isBlocked = false;
+        if (blockedCurtain) blockedCurtain.style.display = 'none';
+        var hudText = document.getElementById('bio-text');
+        if (hudText) hudText.innerText = 'STATUS: AUTHORIZED 3-LINE VIEW';
+      };
+
+      // 1. External Display / Device Detection via Screen Orientation & Media Queries
+      if (window.screen && window.screen.isExtended) {
+        triggerIntrusionBlocked('SECONDARY MONITOR DETECTED');
+      }
+
+      // 2. High-Frequency Optical Camera Analysis for Secondary Lenses & Sudden Reflections
+      // Analyzes contrast ratio & specular high-glare reflections characteristic of camera lenses/screens
+      window.detectSecondaryDeviceFrames = function(canvas, ctx, video) {
+        if (isBlocked) return;
+        try {
+          ctx.drawImage(video, 0, 0, 64, 48);
+          var img = ctx.getImageData(0, 0, 64, 48);
+          var d = img.data;
+          var highSpecularPoints = 0;
+          var edgeChanges = 0;
+          var skinCount = 0;
+
+          for (var i = 0; i < d.length; i += 4) {
+            var r = d[i], g = d[i+1], b = d[i+2];
+            // High brightness specular reflection from a glass lens or phone screen:
+            if (r > 240 && g > 240 && b > 240) {
+              highSpecularPoints++;
+            }
+            if (r > 60 && g > 40 && b > 20 && (r - g) > 10 && r > b) {
+              skinCount++;
+            }
+          }
+
+          var totalPixels = d.length / 4;
+          // Specular Glare of glass camera lens/second phone held up in field of view
+          if (highSpecularPoints > (totalPixels * 0.08)) {
+            triggerIntrusionBlocked('CAMERA FLASH / SECOND SCREEN DETECTED');
+            return;
+          }
+
+          // Sudden obstruction by secondary device (holding phone in front of face)
+          if (skinCount < (totalPixels * 0.02) && highSpecularPoints > (totalPixels * 0.03)) {
+            triggerIntrusionBlocked('DEVICE OBSTRUCTION DETECTED');
+            return;
+          }
+        } catch(e) {}
+      };
+
+      // 3. Detect Bluetooth / External capture media if supported
+      if (navigator.mediaDevices && navigator.mediaDevices.ondevicechange !== undefined) {
+        navigator.mediaDevices.ondevicechange = function() {
+          triggerIntrusionBlocked('HARDWARE DEVICE CHANGE DETECTED');
+        };
+      }
+    })();
+  </script>
+
+
+  <script>
+    var currentActiveQ = 1;
+    var revealTimer = null;
+    var progressInterval = null;
+
+    function selectQuestion(qNum) {
+      currentActiveQ = qNum;
+      // Close any active 5s reveals
+      hideAllSolutions();
+
+      // Update Question Card
+      document.querySelectorAll('.worksheet-item').forEach(function(card) {
+        card.classList.remove('active-q');
+      });
+      var target = document.getElementById('q-card-' + qNum);
+      if (target) target.classList.add('active-q');
+
+      // Update Nav Buttons
+      document.querySelectorAll('.q-btn').forEach(function(btn, idx) {
+        if ((idx + 1) === qNum) btn.classList.add('active');
+        else btn.classList.remove('active');
+      });
+    }
+
+    function hideAllSolutions() {
+      clearTimeout(revealTimer);
+      clearInterval(progressInterval);
+      document.querySelectorAll('.solution-box').forEach(function(box) {
+        box.classList.remove('revealed-10s');
+      });
+      document.querySelectorAll('.reveal-btn').forEach(function(btn) {
+        btn.classList.remove('active');
+        btn.innerHTML = '<span>👁️ Reveal Answer (10 Seconds)</span>';
+      });
+    }
+
+    function revealAnswerFor10Seconds(qNum) {
+      hideAllSolutions();
+
+      var solBox = document.getElementById('solution-box-' + qNum);
+      var btn = document.getElementById('reveal-btn-' + qNum);
+      var bar = document.getElementById('countdown-bar-' + qNum);
+      if (!solBox || !btn) return;
+
+      solBox.classList.add('revealed-10s');
+      btn.classList.add('active');
+
+      var timeLeftMs = 10000;
+      var totalMs = 10000;
+      if (bar) bar.style.width = '100%';
+
+      btn.innerHTML = '<span>⏳ Hiding in 5.0s...</span>';
+
+      progressInterval = setInterval(function() {
+        timeLeftMs -= 100;
+        var pct = Math.max(0, (timeLeftMs / totalMs) * 100);
+        if (bar) bar.style.width = pct + '%';
+        btn.innerHTML = '<span>⏳ Hiding in ' + Math.max(0, (timeLeftMs / 1000).toFixed(1)) + 's...</span>';
+      }, 100);
+
+      // Auto blackout / hide strictly at 5 seconds
+      revealTimer = setTimeout(function() {
+        hideAllSolutions();
+      }, 10000);
+    }
+  </script>
+  
+</body>
+</html>

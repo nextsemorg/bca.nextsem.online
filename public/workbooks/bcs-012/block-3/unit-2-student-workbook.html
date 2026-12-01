@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCS-012 Block-3 Unit 2: Applications of Differential Calculus • Student Practice Workbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 10mm 10mm 10mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { background-color: #f1f5f9; color: #000; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13.5px; line-height: 1.45; }
+    .screen-toolbar { position: sticky; top: 0; z-index: 1000; background: #0f172a; color: #fff; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }
+    .btn { background: #2563eb; color: #fff; border: none; padding: 7px 16px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .sheets-wrapper { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px 0 60px 0; }
+    .a4-page { width: 210mm; min-height: 297mm; background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,0.12); padding: 10mm 12mm; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; page-break-after: always; break-after: page; }
+    @media print { body { background: transparent; } .screen-toolbar { display: none !important; } .sheets-wrapper { padding: 0; gap: 0; } .a4-page { box-shadow: none !important; width: 100% !important; min-height: 297mm !important; padding: 6mm 8mm !important; } }
+    .master-header { border: 2px solid #000; border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; background: #fff; }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #000; padding-bottom: 4px; margin-bottom: 5px; font-size: 11px; font-weight: 800; }
+    .course-badge { border: 1.5px solid #000; padding: 2px 8px; border-radius: 4px; background: #f8fafc; }
+    .block-title { font-size: 20px; font-weight: 900; text-transform: uppercase; }
+    .laser-box { border: 1.8px solid #000; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; background: #fff; }
+    .laser-box.thick { border-width: 2.2px; }
+    .box-title { font-size: 13.5px; font-weight: 800; text-transform: uppercase; border-bottom: 1.5px dashed #000; padding-bottom: 3px; margin-bottom: 6px; display: flex; justify-content: space-between; }
+    .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; padding: 0 3px; font-size: 0.9em; }
+    .frac .num { border-bottom: 1.4px solid #000; padding-bottom: 1px; }
+    .frac .den { padding-top: 1px; }
+    .formula-card { border: 1.8px solid #000; border-radius: 6px; padding: 6px 8px; margin: 4px 0; text-align: center; background: #fafafa; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; }
+    .worksheet-item { border: 1.8px solid #000; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; }
+    .q-header { display: flex; justify-content: space-between; font-weight: 800; font-size: 13px; border-bottom: 1px solid #000; padding-bottom: 3px; margin-bottom: 6px; }
+    .workspace-area { min-height: 85px; border: 1.2px dashed #94a3b8; border-radius: 4px; margin-top: 6px; position: relative; background: #ffffff; }
+    .workspace-label { position: absolute; top: 3px; right: 6px; font-size: 9.5px; color: #94a3b8; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
+    .master-footer { border-top: 1.8px solid #000; padding-top: 5px; margin-top: 8px; display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <h1><span>📘</span><span>BCS-012 Block-3 Unit-2: Applications of Differential Calculus • Student Workbook</span></h1>
+    <button class="btn" onclick="window.print()">🖨️ Print Workbook / Save PDF</button>
+  </div>
+  <div class="sheets-wrapper">
+    <div class="a4-page">
+      <div>
+        <div class="master-header">
+          <div class="top-meta">
+            <span class="course-badge">IGNOU BCA 1st Sem • BCS-012 Mathematics</span>
+            <span>bca.nextsem.online</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+            <div>
+              <div class="block-title">Unit 2: Applications of Differential Calculus</div>
+              <div style="font-size:12px; font-weight:700;">Rate of Change, Increasing/Decreasing Functions & Maxima/Minima</div>
+            </div>
+            <div style="font-size:13px; font-weight:900; border:1.8px solid #000; padding:3px 8px; border-radius:4px;">STUDENT WORKBOOK</div>
+          </div>
+        </div>
+
+        <div class="laser-box thick">
+          <div class="box-title"><span>Key Formulas & Optimization Principles</span><span>Unit 2 Summary</span></div>
+          <p style="font-size:12px;">• <b>Rate of Change:</b> <span class="frac"><span class="num">dA</span><span class="den">dt</span></span> = 2&pi;r &middot; <span class="frac"><span class="num">dr</span><span class="den">dt</span></span> &nbsp;|&nbsp; <b>Strictly Increasing:</b> f&prime;(x) &gt; 0 &nbsp;|&nbsp; <b>Strictly Decreasing:</b> f&prime;(x) &lt; 0</p>
+          <div class="formula-card">Local Maxima: f&prime;(c) = 0 &amp; f&Prime;(c) &lt; 0 &nbsp;&nbsp;|&nbsp;&nbsp; Local Minima: f&prime;(c) = 0 &amp; f&Prime;(c) &gt; 0</div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q1. The radius of a circular ripple in a lake is increasing at the rate of 3 m/s. How fast is the area inside the ripple increasing when radius is 10 m?</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q2. Find the intervals in which the function f(x) = 2x<sup>3</sup> - 9x<sup>2</sup> + 12x + 5 is strictly increasing or decreasing.</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q3. Divide a given positive number 20 into two parts such that their product is maximum.</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+      </div>
+      <div class="master-footer">
+        <div>BCS-012 Block-3 Unit-2 Student Practice Sheet</div>
+        <div>NextSem BCA Library • bca.nextsem.online</div>
+        <div>Page 1 of 1</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

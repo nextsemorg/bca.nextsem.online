@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BCS-012 Block-3 Unit 4: Applications of Integral Calculus • Student Practice Workbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A4 portrait; margin: 10mm 10mm 10mm 10mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    body { background-color: #f1f5f9; color: #000; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13.5px; line-height: 1.45; }
+    .screen-toolbar { position: sticky; top: 0; z-index: 1000; background: #0f172a; color: #fff; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 15px rgba(0,0,0,0.25); }
+    .btn { background: #2563eb; color: #fff; border: none; padding: 7px 16px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .sheets-wrapper { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px 0 60px 0; }
+    .a4-page { width: 210mm; min-height: 297mm; background: #fff; box-shadow: 0 4px 20px rgba(0,0,0,0.12); padding: 10mm 12mm; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; page-break-after: always; break-after: page; }
+    @media print { body { background: transparent; } .screen-toolbar { display: none !important; } .sheets-wrapper { padding: 0; gap: 0; } .a4-page { box-shadow: none !important; width: 100% !important; min-height: 297mm !important; padding: 6mm 8mm !important; } }
+    .master-header { border: 2px solid #000; border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; background: #fff; }
+    .top-meta { display: flex; justify-content: space-between; align-items: center; border-bottom: 1.5px solid #000; padding-bottom: 4px; margin-bottom: 5px; font-size: 11px; font-weight: 800; }
+    .course-badge { border: 1.5px solid #000; padding: 2px 8px; border-radius: 4px; background: #f8fafc; }
+    .block-title { font-size: 20px; font-weight: 900; text-transform: uppercase; }
+    .laser-box { border: 1.8px solid #000; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; background: #fff; }
+    .laser-box.thick { border-width: 2.2px; }
+    .box-title { font-size: 13.5px; font-weight: 800; text-transform: uppercase; border-bottom: 1.5px dashed #000; padding-bottom: 3px; margin-bottom: 6px; display: flex; justify-content: space-between; }
+    .frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; padding: 0 3px; font-size: 0.9em; }
+    .frac .num { border-bottom: 1.4px solid #000; padding-bottom: 1px; }
+    .frac .den { padding-top: 1px; }
+    .formula-card { border: 1.8px solid #000; border-radius: 6px; padding: 6px 8px; margin: 4px 0; text-align: center; background: #fafafa; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; }
+    .worksheet-item { border: 1.8px solid #000; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; }
+    .q-header { display: flex; justify-content: space-between; font-weight: 800; font-size: 13px; border-bottom: 1px solid #000; padding-bottom: 3px; margin-bottom: 6px; }
+    .workspace-area { min-height: 85px; border: 1.2px dashed #94a3b8; border-radius: 4px; margin-top: 6px; position: relative; background: #ffffff; }
+    .workspace-label { position: absolute; top: 3px; right: 6px; font-size: 9.5px; color: #94a3b8; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; }
+    .master-footer { border-top: 1.8px solid #000; padding-top: 5px; margin-top: 8px; display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <h1><span>📘</span><span>BCS-012 Block-3 Unit-4: Applications of Integral Calculus • Student Workbook</span></h1>
+    <button class="btn" onclick="window.print()">🖨️ Print Workbook / Save PDF</button>
+  </div>
+  <div class="sheets-wrapper">
+    <div class="a4-page">
+      <div>
+        <div class="master-header">
+          <div class="top-meta">
+            <span class="course-badge">IGNOU BCA 1st Sem • BCS-012 Mathematics</span>
+            <span>bca.nextsem.online</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+            <div>
+              <div class="block-title">Unit 4: Applications of Integral Calculus</div>
+              <div style="font-size:12px; font-weight:700;">Definite Integrals, Area Under Curves & Length of Arc</div>
+            </div>
+            <div style="font-size:13px; font-weight:900; border:1.8px solid #000; padding:3px 8px; border-radius:4px;">STUDENT WORKBOOK</div>
+          </div>
+        </div>
+
+        <div class="laser-box thick">
+          <div class="box-title"><span>Definite Integrals & Curve Area</span><span>Unit 4 Summary</span></div>
+          <p style="font-size:12px;">• <b>Area under Curve:</b> A = &int;<sub>a</sub><sup>b</sup> y dx &nbsp;|&nbsp; <b>Odd Function:</b> &int;<sub>-a</sub><sup>a</sup> f(x) dx = 0 if f(-x) = -f(x)</p>
+          <div class="formula-card">Arc Length: L = &int;<sub>a</sub><sup>b</sup> &radic;[ 1 + (<span class="frac"><span class="num">dy</span><span class="den">dx</span></span>)<sup>2</sup> ] dx &nbsp;|&nbsp; Even Function: &int;<sub>-a</sub><sup>a</sup> f(x) dx = 2 &int;<sub>0</sub><sup>a</sup> f(x) dx</div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q1. Find the area bounded by the curve y = x<sup>2</sup>, the x-axis, and the ordinates x = 1 and x = 3.</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q2. Evaluate using properties of definite integrals: &int;<sub>-&pi;/4</sub><sup>&pi;/4</sup> tan<sup>3</sup>(x) dx</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+
+        <div class="worksheet-item">
+          <div class="q-header">
+            <span>Q3. Find the area between the parabola y<sup>2</sup> = 4ax and the line y = 2a.</span>
+            <span>[5 Marks]</span>
+          </div>
+          <div class="workspace-area" style="min-height: 110px;"><span class="workspace-label">Student Answer Space</span></div>
+        </div>
+      </div>
+      <div class="master-footer">
+        <div>BCS-012 Block-3 Unit-4 Student Practice Sheet</div>
+        <div>NextSem BCA Library • bca.nextsem.online</div>
+        <div>Page 1 of 1</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
