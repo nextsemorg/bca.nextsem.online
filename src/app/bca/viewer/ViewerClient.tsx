@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useProgress } from '@/context/ProgressContext';
 import { Capacitor } from '@capacitor/core';
+import bcaDriveMap from '@/data/bcaDriveMap.json';
 
 interface Message {
   id: string;
@@ -64,22 +65,37 @@ export default function TextbookViewer() {
   const router = useRouter();
   const { completedChapters, markCompleted, markIncomplete } = useProgress();
 
-  const fileUrl = searchParams.get('url') || searchParams.get('file') || '';
+  const rawFileUrl = searchParams.get('url') || searchParams.get('file') || '';
+  const decodedRawUrl = (() => {
+    try { return decodeURIComponent(rawFileUrl); } catch { return rawFileUrl; }
+  })();
+  const mappedDriveId =
+    (bcaDriveMap as Record<string, string>)[rawFileUrl] ||
+    (bcaDriveMap as Record<string, string>)[decodedRawUrl];
+  const fileUrl = mappedDriveId
+    ? `https://drive.google.com/file/d/${mappedDriveId}/preview`
+    : rawFileUrl.includes('drive.google.com/file/d/')
+      ? rawFileUrl.replace(/\/view(\?.*)?$/, '/preview')
+      : rawFileUrl;
   const fileTitle = searchParams.get('title') || searchParams.get('fallback') || 'Textbook Unit';
   const pageParam = searchParams.get('page');
+
+  const isGoogleDrive = fileUrl.includes('drive.google.com');
 
   // Compute canonical absolute PDF URL
   const absolutePdfUrl = fileUrl.startsWith('http')
     ? fileUrl
     : `https://nextsem.online${fileUrl.startsWith('/') ? '' : '/'}${fileUrl}`;
 
-  const isExternalPdf = fileUrl.startsWith('http') && !fileUrl.includes('nextsem.online');
-  const isPdfFile = fileUrl.toLowerCase().endsWith('.pdf') || fileUrl.includes('/BCA_NEW_Books/') || isExternalPdf;
+  const isExternalPdf = fileUrl.startsWith('http') && !fileUrl.includes('nextsem.online') && !isGoogleDrive;
+  const isPdfFile = fileUrl.toLowerCase().endsWith('.pdf') || fileUrl.includes('/BCA_NEW_Books/') || isExternalPdf || isGoogleDrive;
 
   const mozillaDocsUrl = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(absolutePdfUrl)}`;
-  const googleDocsUrl = `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(absolutePdfUrl)}`;
+  const googleDocsUrl = isGoogleDrive
+    ? fileUrl
+    : `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(absolutePdfUrl)}`;
 
-  // Default viewer mode: 'mozilla' for external PDFs, 'direct' for local/CDN PDFs
+  // Default viewer mode: 'direct' for Google Drive / local PDFs, 'mozilla' for other external PDFs
   const [viewMode, setViewMode] = useState<'mozilla' | 'direct' | 'google'>(
     isExternalPdf ? 'mozilla' : 'direct'
   );
@@ -104,16 +120,20 @@ export default function TextbookViewer() {
 
   // Trigger browser file download automatically
   const triggerAutoDownload = useCallback((url: string, filename?: string) => {
+    const driveMatch = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+    const resolvedUrl = driveMatch
+      ? `https://drive.google.com/uc?export=download&id=${driveMatch[1]}`
+      : url;
     try {
       const a = document.createElement('a');
-      a.href = url;
+      a.href = resolvedUrl;
       a.download = filename || 'IGNOU_BCA_Lesson_Notes.pdf';
       a.target = '_blank';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
     } catch (e) {
-      window.open(url, '_blank');
+      window.open(resolvedUrl, '_blank');
     }
   }, []);
 
