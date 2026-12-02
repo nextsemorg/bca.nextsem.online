@@ -72,6 +72,7 @@ const PUBLISHED_ROUTES: RouteEntry[] = [
   { path: '/exam-pass', label: 'Exam Pass Revision', category: 'Exams & CBT', type: 'Static Page' },
   { path: '/december-2026-last-moment-revision', label: 'Dec 2026 Last-Moment Revision', category: 'Exams & CBT', type: 'Static Page' },
   { path: '/tests/sprint1', label: 'Sprint 1 Mock Test', category: 'Exams & CBT', type: 'Static Page' },
+  { path: '/tests/sem1-block1', label: 'Sem 1 Block 1 Test (BCS-012 & BCS-111)', category: 'Exams & CBT', type: 'Static Page' },
   { path: '/algorithms-and-flowcharts-10-master-problems.html', label: 'Algorithms & Flowcharts 10 Problems', category: 'Exams & CBT', type: 'HTML Studio' },
   { path: '/os-unit2-fill-in-the-blanks.html', label: 'OS Unit 2 Fill-in-the-Blanks', category: 'Exams & CBT', type: 'HTML Studio' },
   { path: '/ai', label: 'AI Assistant Hub', category: 'AI & Tools', type: 'Static Page' },
