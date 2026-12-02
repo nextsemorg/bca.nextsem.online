@@ -156,6 +156,20 @@ export default function RootLayout({
           src="/theme-init.js"
           strategy="beforeInteractive"
         />
+        {/* Google Analytics 4 (GA4) */}
+        <Script
+          id="ga4-gtag-src"
+          strategy="afterInteractive"
+          src="https://www.googletagmanager.com/gtag/js?id=G-HT7CETXT6J"
+        />
+        <Script id="ga4-gtag-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-HT7CETXT6J', { page_path: window.location.pathname });
+          `}
+        </Script>
         {/* Google AdSense Script */}
         <Script
           id="adsbygoogle-init"

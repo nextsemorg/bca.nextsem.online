@@ -164,8 +164,8 @@ export default function PortalInventoryPage() {
           </div>
           <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-4">
             <div className="text-xs font-bold uppercase tracking-wider text-slate-400">Traffic &amp; Monetization</div>
-            <div className="mt-2 text-lg font-extrabold text-amber-400">AdSense Active</div>
-            <div className="mt-1 text-xs text-slate-400">ca-pub-5947565211927754 • Firebase CDN</div>
+            <div className="mt-2 text-lg font-extrabold text-emerald-400">AdSense + GA4 Active</div>
+            <div className="mt-1 text-xs text-slate-400">ca-pub-5947565211927754 • G-HT7CETXT6J</div>
           </div>
         </section>
 
