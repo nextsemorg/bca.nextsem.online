@@ -412,11 +412,6 @@ export const bcaSemesters: BcaSemester[] = [
                 "fileName": "Unit3.pdf",
                 "displayName": "Major ecosystem",
                 "isInteractive": false
-              },
-              {
-                "fileName": "Unit1.pdf",
-                "displayName": "Our environment",
-                "isInteractive": false
               }
             ]
           },
