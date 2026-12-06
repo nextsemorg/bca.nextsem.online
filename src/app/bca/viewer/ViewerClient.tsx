@@ -69,18 +69,25 @@ export default function TextbookViewer() {
   const decodedRawUrl = (() => {
     try { return decodeURIComponent(rawFileUrl); } catch { return rawFileUrl; }
   })();
+  const normDriveKey = (p: string) =>
+    p.toLowerCase()
+      .replace(/bcs-111/g, 'bcs-011')
+      .replace(/unit[\s_-]+(\d+)/g, 'unit$1')
+      .replace(/\s+/g, '');
+  const normTarget = normDriveKey(decodedRawUrl);
   const mappedDriveId =
     (bcaDriveMap as Record<string, string>)[rawFileUrl] ||
-    (bcaDriveMap as Record<string, string>)[decodedRawUrl];
-  const fileUrl = mappedDriveId
-    ? `https://drive.google.com/file/d/${mappedDriveId}/preview`
-    : rawFileUrl.includes('drive.google.com/file/d/')
-      ? rawFileUrl.replace(/\/view(\?.*)?$/, '/preview')
-      : rawFileUrl;
+    (bcaDriveMap as Record<string, string>)[decodedRawUrl] ||
+    Object.entries(bcaDriveMap as Record<string, string>).find(([k]) => normDriveKey(k) === normTarget)?.[1];
+  const driveMatch = rawFileUrl.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+  const resolvedDriveId = mappedDriveId || (driveMatch ? driveMatch[1] : undefined);
+  const fileUrl = resolvedDriveId
+    ? `https://drive.google.com/uc?export=view&id=${resolvedDriveId}`
+    : rawFileUrl;
   const fileTitle = searchParams.get('title') || searchParams.get('fallback') || 'Textbook Unit';
   const pageParam = searchParams.get('page');
 
-  const isGoogleDrive = fileUrl.includes('drive.google.com');
+  const isGoogleDrive = Boolean(resolvedDriveId) || fileUrl.includes('drive.google.com');
 
   // Compute canonical absolute PDF URL
   const absolutePdfUrl = fileUrl.startsWith('http')
@@ -91,12 +98,9 @@ export default function TextbookViewer() {
   const isPdfFile = fileUrl.toLowerCase().endsWith('.pdf') || fileUrl.includes('/BCA_NEW_Books/') || isExternalPdf || isGoogleDrive;
 
   const mozillaDocsUrl = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(absolutePdfUrl)}`;
-  const googleDocsUrl = isGoogleDrive
-    ? fileUrl
-    : `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(absolutePdfUrl)}`;
 
-  // Default viewer mode: 'direct' for Google Drive / local PDFs, 'mozilla' for other external PDFs
-  const [viewMode, setViewMode] = useState<'mozilla' | 'direct' | 'google'>(
+  // Default viewer mode: 'direct' for native browser PDF or 'mozilla' for Mozilla PDF.js (NO Google PDF viewer)
+  const [viewMode, setViewMode] = useState<'mozilla' | 'direct'>(
     isExternalPdf ? 'mozilla' : 'direct'
   );
   const [showLaunchModal, setShowLaunchModal] = useState<boolean>(false);
@@ -110,8 +114,6 @@ export default function TextbookViewer() {
   let iframeSrc = fileUrl;
   if (viewMode === 'mozilla') {
     iframeSrc = mozillaDocsUrl;
-  } else if (viewMode === 'google') {
-    iframeSrc = googleDocsUrl;
   } else {
     if (fileUrl && pageParam && !fileUrl.includes('#page=')) {
       iframeSrc = `${fileUrl}#page=${pageParam}`;
@@ -455,19 +457,6 @@ export default function TextbookViewer() {
               title="View PDF directly in browser"
             >
               📄 Direct
-            </button>
-            <button
-              onClick={() => {
-                setViewMode('google');
-                setIframeLoaded(false);
-                setIframeTimedOut(false);
-              }}
-              className={`px-2.5 py-1 rounded-lg font-bold transition-all cursor-pointer ${
-                viewMode === 'google' ? "bg-cyan-600 text-white shadow-sm" : "text-slate-400 hover:text-white"
-              }`}
-              title="View PDF via Google Docs"
-            >
-              🌐 Google View
             </button>
           </div>
 

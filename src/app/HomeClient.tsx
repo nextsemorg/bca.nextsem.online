@@ -142,9 +142,9 @@ export default function HomeClient() {
           {/* Official Logo & Clean Title */}
           <Link href="/" className="flex items-center gap-3 group focus:outline-none">
             <img 
-              src="/nextsem-bca-logo.svg" 
-              alt="NextSem BCA Logo" 
-              className="w-10 h-11 object-contain drop-shadow-xs"
+              src="/bca-ns-nextsem.gif" 
+              alt="BCA by NextSem Logo" 
+              className="w-11 h-11 rounded-xl object-cover border border-[#00C875]/60 shadow-xs"
             />
             <div className="flex flex-col">
               <span className="text-xl sm:text-2xl font-black tracking-tight text-blue-900 dark:text-blue-400 leading-none">

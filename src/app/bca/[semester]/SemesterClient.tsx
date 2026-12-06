@@ -147,6 +147,22 @@ export default function SemesterSubjectsDashboard({ semester }: { semester: stri
     return `/bca/${semesterId}/${subCode.toLowerCase()}`;
   };
 
+  const getUnitTargetUrl = (subCode: string, block: { name: string; path: string }, unit: { fileName: string; displayName: string }) => {
+    const isComputerBasics = subCode === "BCS-111" || subCode === "BCS-011";
+    const fn = unit.fileName.toLowerCase();
+    const bn = block.name.toLowerCase();
+    const dn = unit.displayName.toLowerCase();
+    if (isComputerBasics) {
+      if (bn.includes("block 1") && (fn.includes("unit-1") || fn.includes("unit 1"))) return "/bca/semester-1/bcs-011-computer-basics/unit-1/lessons";
+      if (dn.includes("operating system") || (bn.includes("block 2") && fn.includes("unit-2"))) return "/bca/notes/bcs-011-unit-2-operating-system";
+      if (fn.includes("unit-5") || fn.includes("unit 5")) return "/bca/notes/bcs-011-unit-5";
+      if (dn.includes("concept in programming language") || (bn.includes("block 2") && fn.includes("unit-3"))) return "/bca/notes/bcs-011-unit-3-programming-languages";
+      if (dn.includes("networking and internet") || (bn.includes("block 3") && (fn.includes("unit-1") || fn.includes("unit 1")))) return "/bca/notes/bcs-011-block-3-unit-1-networking-and-internet";
+    }
+    const pdfPath = `/BCA_NEW_Books/${block.path}/${unit.fileName}`;
+    return `/bca/viewer?file=${encodeURIComponent(pdfPath)}&title=${encodeURIComponent(unit.displayName)}`;
+  };
+
   const getSubjectCredits = (subCode: string) => {
     if (subCode === "BCSL-013") return 2;
     return 4;
@@ -326,10 +342,10 @@ export default function SemesterSubjectsDashboard({ semester }: { semester: stri
                         Textbook Units
                       </div>
                       <div className="flex flex-wrap gap-2">
-                        {allUnits.slice(0, 4).map((unit, uIdx) => (
+                        {sub.blocks.flatMap(b => b.units.map(u => ({ block: b, unit: u }))).slice(0, 4).map(({ block, unit }, uIdx) => (
                           <Link
-                            key={unit.fileName}
-                            href={targetUrl}
+                            key={`${block.name}-${unit.fileName}-${uIdx}`}
+                            href={getUnitTargetUrl(sub.code, block, unit)}
                             className="px-3 py-1 rounded-full text-xs font-bold transition-all bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 active:scale-95"
                           >
                             Unit {uIdx + 1}
@@ -408,16 +424,16 @@ export default function SemesterSubjectsDashboard({ semester }: { semester: stri
                         Units Catalog
                       </div>
                       <div className="space-y-1.5">
-                        {allUnits.slice(0, 4).map((unit, idx) => (
+                        {sub.blocks.flatMap(b => b.units.map(u => ({ block: b, unit: u }))).slice(0, 4).map(({ block, unit }, idx) => (
                           <div 
-                            key={unit.fileName}
+                            key={`${block.name}-${unit.fileName}-${idx}`}
                             className="flex items-center justify-between p-2 rounded-xl bg-slate-50 dark:bg-neutral-900/60 border border-slate-200 dark:border-neutral-800/60 text-xs"
                           >
                             <span className="text-slate-700 dark:text-slate-300 font-bold truncate max-w-[130px]" title={unit.displayName}>
                               Unit {idx + 1}: {unit.displayName.replace(/^Unit-\d+:\s*/i, '')}
                             </span>
                             <Link
-                              href={targetUrl}
+                              href={getUnitTargetUrl(sub.code, block, unit)}
                               className="px-2.5 py-1 rounded-lg bg-amber-400 hover:bg-amber-500 text-black text-[10px] font-black shrink-0 transition-transform active:scale-95 shadow-xs"
                             >
                               Start Unit
