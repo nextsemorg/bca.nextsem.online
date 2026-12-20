@@ -324,6 +324,40 @@ export default function CurriculumClient() {
                         <div className="text-[11px] text-slate-400">
                           {subj.blocks.length} Block{subj.blocks.length > 1 ? "s" : ""} • {subj.blocks.reduce((acc, b) => acc + b.units.length, 0)} Units Covered
                         </div>
+
+                        {subj.code === "BCS-054" && (
+                          <div className="pt-2 space-y-1.5">
+                            <div className="text-[10px] font-black uppercase tracking-wider text-emerald-400">
+                              10-Session Duplex A4 PYQ PDFs (Google Drive)
+                            </div>
+                            <div className="flex flex-wrap gap-1.5">
+                              {[
+                                { label: "Front Cover", url: "https://drive.google.com/file/d/1jA0jqatx2y_E4G7gAaEwwGMRNr_pEWb8/view" },
+                                { label: "Master (189p)", url: "https://drive.google.com/file/d/1l_MMUe8V2o6nMuqsLgCXKbHph1a7mXi0/view" },
+                                { label: "Jun 2026", url: "https://drive.google.com/file/d/1ASnjFGv70-mcGmk0CSBv3qfPgwNbWuHz/view" },
+                                { label: "Dec 2025", url: "https://drive.google.com/file/d/146BnmTJr2-jA1SV_5BrnG6DQ1VTkVhbs/view" },
+                                { label: "Jun 2025", url: "https://drive.google.com/file/d/1kn1bt_02ypTzCzkdWMtsiUfmaXsvaJ8_/view" },
+                                { label: "Dec 2024", url: "https://drive.google.com/file/d/1OKJwyxfGIHiC6cJex6Cx6GxgFWCuYA1D/view" },
+                                { label: "Jun 2024", url: "https://drive.google.com/file/d/1UZPGZIJ3vSvd4hxcBRx3vhmj4S3A_hMg/view" },
+                                { label: "Dec 2023", url: "https://drive.google.com/file/d/16tsCTooomxRVQOuc6k76t6GjoDJqXSXd/view" },
+                                { label: "Jun 2023", url: "https://drive.google.com/file/d/15ffrq0ngvbdLSSfRDbzN6Qn_-wIjYzI-/view" },
+                                { label: "Dec 2022", url: "https://drive.google.com/file/d/1bBzbW8oeKpNlmRUcAMtvOCqBKPnY71Gk/view" },
+                                { label: "Jun 2022", url: "https://drive.google.com/file/d/1gDKHBLTQdxhR4K6-gSUmbDfaMRlFov2t/view" },
+                                { label: "Dec 2021", url: "https://drive.google.com/file/d/10Clrdr8FdRimP7oIPgPZatmw9XuqPrGr/view" },
+                              ].map((pdf) => (
+                                <a
+                                  key={pdf.label}
+                                  href={pdf.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="px-2 py-0.5 rounded-md bg-emerald-950/70 hover:bg-emerald-900 text-emerald-300 border border-emerald-700/60 text-[10px] font-bold transition-colors"
+                                >
+                                  {pdf.label}
+                                </a>
+                              ))}
+                            </div>
+                          </div>
+                        )}
                       </div>
 
                       <div className="pt-2 border-t border-slate-800 flex items-center justify-between">
