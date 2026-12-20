@@ -21,9 +21,9 @@ export default function AndroidBackButtonHandler() {
       }
 
       // 2. Custom routing logic for Android hardware back button
-      if (pathname?.startsWith('/bca/practical/day-')) {
-        router.push('/bca/practical');
-      } else if (pathname === '/bca/practical') {
+      if (pathname?.startsWith('https://nextsem.online/practical/day-')) {
+        router.push('https://nextsem.online/practical');
+      } else if (pathname === 'https://nextsem.online/practical') {
         router.push('/bca');
       } else if (pathname?.startsWith('/bca/semester-') || pathname?.startsWith('/bca/notes/')) {
         router.push('/bca');

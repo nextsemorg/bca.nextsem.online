@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { useRouter } from "next/navigation";
@@ -178,7 +178,7 @@ export default function PracticalTaskLiveCodingStudio({ lesson, nextLesson, onAl
       }, 1000);
     } else if (countdown === 0 && nextLesson) {
       // Auto-advance to next lesson!
-      router.push(`/bca/practical/${nextLesson.slug}`);
+      router.push(`https://nextsem.online/practical/${nextLesson.slug}`);
     }
 
     return () => {
@@ -188,7 +188,7 @@ export default function PracticalTaskLiveCodingStudio({ lesson, nextLesson, onAl
 
   const handleAdvanceNow = () => {
     if (nextLesson) {
-      router.push(`/bca/practical/${nextLesson.slug}`);
+      router.push(`https://nextsem.online/practical/${nextLesson.slug}`);
     }
   };
 

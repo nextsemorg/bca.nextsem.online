@@ -289,7 +289,7 @@ export default function BcaPracticalSidebar({
             </div>
           </div>
           <Link
-            href="/bca/practical"
+            href="https://nextsem.online/practical"
             className="text-[10px] font-extrabold text-blue-600 dark:text-blue-400 hover:underline px-2 py-1 rounded-md hover:bg-blue-50 dark:hover:bg-neutral-900 transition-colors shrink-0"
             title="Open Practical Hub Overview"
           >
@@ -435,7 +435,7 @@ export default function BcaPracticalSidebar({
                       <Link
                         key={l.id}
                         ref={isCurrent ? activeDayRef : null}
-                        href={`/bca/practical/${l.slug}`}
+                        href={`https://nextsem.online/practical/${l.slug}`}
                         className={`group flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg text-xs transition-all ${
                           isCurrent
                             ? "bg-blue-600 text-white font-black shadow-xs ring-1 ring-blue-500"

@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import BcaHeaderNav from "@/components/bca/BcaHeaderNav";
 import Footer from "@/components/Footer";
+import A5PrintToolbar from "@/components/A5PrintToolbar";
 
 interface UnitItem {
   unitNo: string;
@@ -454,6 +455,7 @@ const revisionSubjectsData: SubjectCatalog[] = [
 
 export default function December2026LastMomentRevisionPage() {
   const [activeSubject, setActiveSubject] = useState<string>("BCS-011");
+  const [notebookMode, setNotebookMode] = useState<boolean>(false);
   const [expandedBlocks, setExpandedBlocks] = useState<Record<string, boolean>>({
     "BCS-011-Block 1": true,
     "BCS-011-Block 2": true,
@@ -503,7 +505,12 @@ export default function December2026LastMomentRevisionPage() {
       </div>
 
       {/* MAIN CONTAINER */}
-      <main className="max-w-6xl mx-auto px-4 sm:px-6 py-8 flex-1 w-full space-y-8">
+      <main className={`max-w-6xl mx-auto px-4 sm:px-6 py-8 flex-1 w-full space-y-8 ${notebookMode ? "a5-notebook-shell my-4" : ""}`}>
+        <A5PrintToolbar
+          title="December 2026 Last Moment Revision Kit"
+          notebookMode={notebookMode}
+          onToggleNotebookMode={() => setNotebookMode((v) => !v)}
+        />
 
         {/* HERO SECTION */}
         <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#111624] via-[#0d121c] to-[#1a0e19] p-6 sm:p-10 border border-white/10 shadow-2xl space-y-5">

@@ -53,7 +53,7 @@ export default function UserSitemap() {
       },
       { 
         title: "BCA Practical Learning Portal", 
-        url: "/bca/practical", 
+        url: "https://nextsem.online/practical", 
         category: "bca", 
         description: "3-Year job-oriented practical training system across 6 Semesters, 4 career tracks, daily 2-hour hands-on coding labs, and GitHub portfolio milestones.", 
         icon: <Code size={16} />, 

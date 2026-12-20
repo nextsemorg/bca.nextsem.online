@@ -283,7 +283,7 @@ export default function ProfileClient() {
                 Next Up: <strong className="text-black dark:text-white">Day {nextLessonObj.day}: {nextLessonObj.title}</strong>
               </span>
               <Link
-                href={`/bca/practical/${nextLessonObj.slug}`}
+                href={`https://nextsem.online/practical/${nextLessonObj.slug}`}
                 className="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shrink-0 inline-flex items-center gap-1.5 transition-all active:scale-95 shadow-sm"
               >
                 <span>Continue</span>
@@ -437,7 +437,7 @@ export default function ProfileClient() {
                         )}
 
                         <Link
-                          href={`/bca/practical/${lesson.slug}`}
+                          href={`https://nextsem.online/practical/${lesson.slug}`}
                           className="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-neutral-800 dark:hover:bg-neutral-700 text-black dark:text-white font-bold text-xs transition-all"
                         >
                           Review
@@ -445,7 +445,7 @@ export default function ProfileClient() {
                       </>
                     ) : (
                       <Link
-                        href={`/bca/practical/${lesson.slug}`}
+                        href={`https://nextsem.online/practical/${lesson.slug}`}
                         className="px-3.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition-all active:scale-95"
                       >
                         <Play size={12} />

@@ -1270,13 +1270,13 @@ export default function Sprint1TestClient() {
         </span>
         <div className="space-y-1.5 text-xs font-medium">
           <Link
-            href="/bca/practical/day-6-html-semantic-elements-and-page-structure"
+            href="https://nextsem.online/practical/day-6-html-semantic-elements-and-page-structure"
             className="block p-2 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-[#121622] dark:hover:bg-[#181d2c] border border-slate-200 dark:border-neutral-800 text-[#04AA6D] hover:underline truncate"
           >
             Day 6: Semantic Elements Lesson ➔
           </Link>
           <Link
-            href="/bca/practical"
+            href="https://nextsem.online/practical"
             className="block p-2 rounded-xl bg-slate-50 hover:bg-slate-100 dark:bg-[#121622] dark:hover:bg-[#181d2c] border border-slate-200 dark:border-neutral-800 text-slate-700 dark:text-neutral-300 hover:text-slate-900 dark:hover:text-white truncate"
           >
             BCA Practical 360-Day Hub ➔
@@ -1455,7 +1455,7 @@ export default function Sprint1TestClient() {
             </button>
 
             <Link
-              href="/bca/practical/day-6-html-semantic-elements-and-page-structure"
+              href="https://nextsem.online/practical/day-6-html-semantic-elements-and-page-structure"
               className="px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-[#14151a] border border-[#04AA6D]/40 text-[#04AA6D] font-bold text-xs hover:bg-slate-200 dark:hover:bg-[#1a1b22] transition-all flex items-center gap-1.5"
             >
               <span>Day 6 Practical Lesson ➔</span>
@@ -1696,7 +1696,7 @@ export default function Sprint1TestClient() {
               <span>BCA Hub</span>
             </Link>
             <span className="text-slate-400 dark:text-neutral-600 font-bold">❯</span>
-            <Link href="/bca/practical" className="text-[#04AA6D] hover:text-[#05c47d] underline decoration-[#04AA6D] font-bold">
+            <Link href="https://nextsem.online/practical" className="text-[#04AA6D] hover:text-[#05c47d] underline decoration-[#04AA6D] font-bold">
               <span>Practical Portal</span>
             </Link>
             <span className="text-slate-400 dark:text-neutral-600 font-bold">❯</span>

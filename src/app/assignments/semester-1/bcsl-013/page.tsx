@@ -1431,7 +1431,7 @@ EOF`}
                       </div>
 
                       <Link
-                        href={`/bca/practical/${lesson.slug}`}
+                        href={`https://nextsem.online/practical/${lesson.slug}`}
                         className="w-full sm:w-auto px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition-all text-center shrink-0 min-h-[44px] flex items-center justify-center gap-1 active:scale-98 shadow-sm"
                       >
                         <span>Start Lab</span>

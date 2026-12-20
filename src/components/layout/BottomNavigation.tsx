@@ -108,7 +108,7 @@ const BottomNavigation = () => {
 
   if (isFullscreen) return null;
   if (!mounted) return null;
-  if (pathname === '/simulator') return null;
+  if (pathname === '/simulator' || pathname?.startsWith('/computer-basics')) return null;
 
   const isLessonRoute = Boolean(
     pathname && (
@@ -168,9 +168,9 @@ const BottomNavigation = () => {
     return {
       id: 'practical',
       label: 'Practical',
-      path: '/bca/practical',
+      path: 'https://nextsem.online/practical',
       icon: Sparkles,
-      isActive: (pathname === '/bca/practical' || pathname?.startsWith('/bca/practical/')) && !menuOpen
+      isActive: (pathname === 'https://nextsem.online/practical' || pathname?.startsWith('https://nextsem.online/practical/')) && !menuOpen
     };
   };
 
@@ -346,7 +346,7 @@ const BottomNavigation = () => {
                 </div>
 
                 <Link
-                  href="/bca/practical"
+                  href="https://nextsem.online/practical"
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between p-3 bg-slate-50 hover:bg-slate-100 dark:bg-neutral-900 dark:hover:bg-neutral-800 border border-slate-200 dark:border-neutral-800 rounded-xl transition-all group"
                 >
@@ -435,7 +435,7 @@ const BottomNavigation = () => {
 
       {/* Clean Educational Bottom Navigation Bar (Visible on Mobile) */}
       <nav 
-        className={`fixed left-0 right-0 bottom-0 z-[999] md:hidden select-none bg-white border-t border-slate-200 shadow-md transition-all duration-200 print:hidden ${
+        className={`fixed left-0 right-0 bottom-0 z-[999] md:hidden select-none bg-white/95 dark:bg-[#0c1328]/95 backdrop-blur-md border-t border-slate-200 dark:border-emerald-500/30 shadow-md transition-all duration-200 print:hidden ${
           navVisible ? 'translate-y-0 opacity-100 pointer-events-auto' : 'translate-y-full opacity-0 pointer-events-none'
         }`}
         style={{ paddingBottom: 'calc(0.4rem + env(safe-area-inset-bottom))', paddingTop: '0.4rem' }}
@@ -451,17 +451,17 @@ const BottomNavigation = () => {
                 href={tab.path}
                 className={`relative flex flex-col items-center justify-center py-1 px-3 rounded-lg transition-all duration-150 active:scale-95 focus:outline-none ${
                   active 
-                    ? 'text-blue-700 font-extrabold' 
-                    : 'text-slate-600 hover:text-slate-900'
+                    ? 'text-[#04AA6D] font-extrabold' 
+                    : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
-                <Icon size={22} className={active ? "text-blue-700 stroke-[2.5]" : "text-slate-500 stroke-[2]"} />
-                <span className={`text-[11px] tracking-tight mt-1 ${active ? 'text-blue-700 font-bold' : 'text-slate-600'}`}>
+                <Icon size={22} className={active ? "text-[#04AA6D] stroke-[2.5]" : "text-slate-500 dark:text-slate-400 stroke-[2]"} />
+                <span className={`text-[11px] tracking-tight mt-1 ${active ? 'text-[#04AA6D] font-bold' : 'text-slate-600 dark:text-slate-300'}`}>
                   {tab.label}
                 </span>
 
                 {active && (
-                  <span className="absolute -top-1 w-6 h-0.5 bg-blue-600 rounded-full" />
+                  <span className="absolute -top-1 w-6 h-0.5 bg-[#04AA6D] rounded-full" />
                 )}
               </Link>
             );

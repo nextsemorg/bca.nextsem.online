@@ -243,7 +243,7 @@ export default function UniversityCoursesDashboard() {
             {/* Action Buttons */}
             <div className="pt-2 flex flex-wrap items-center gap-3">
               <Link
-                href="/bca/practical"
+                href="https://nextsem.online/practical"
                 className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black text-xs sm:text-sm shadow-sm transition-all active:scale-95 cursor-pointer"
               >
                 <Sparkles size={16} />

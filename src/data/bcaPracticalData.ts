@@ -11366,8 +11366,8 @@ export function getNextPracticalDayUrl(completedDays: number[] = []): string {
   const nextDay = getNextPracticalDayNumber(completedDays);
   const lesson = getPracticalLessonByDay(nextDay);
   if (lesson) {
-    return `/bca/practical/${lesson.slug}`;
+    return `https://nextsem.online/practical/${lesson.slug}`;
   }
   const firstLesson = PRACTICAL_LESSONS[0];
-  return firstLesson ? `/bca/practical/${firstLesson.slug}` : `/bca/practical/day-1-html-setup-first-webpage`;
+  return firstLesson ? `https://nextsem.online/practical/${firstLesson.slug}` : `https://nextsem.online/practical/day-1-html-setup-first-webpage`;
 }

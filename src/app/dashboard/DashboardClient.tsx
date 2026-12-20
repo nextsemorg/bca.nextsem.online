@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import React, { useState, useEffect, useMemo, useCallback } from "react";
 import Link from "next/link";
@@ -713,7 +713,7 @@ export default function DashboardClient() {
         `2. Apply the requested corrections.\n` +
         `3. Push your updated code to your GitHub repo.\n` +
         `4. Re-submit your project link on the practical lesson page:\n` +
-        `https://cs.nextsem.online/bca/practical/day-${sub.day}\n\n` +
+        `https://cs.nextsem.onlinehttps://nextsem.online/practical/day-${sub.day}\n\n` +
         `Er. Manoj Kumar will review your updated submission once you re-submit! 🚀`;
 
       const cleanPhone = studentPhone.replace(/[^0-9]/g, "");
@@ -731,7 +731,7 @@ export default function DashboardClient() {
         `Your submission for Day ${sub.day}: "${sub.lessonTitle}" has been reviewed by Er. Manoj Kumar and reset for revisions.\n\n` +
         `Faculty Instructions:\n${reasonText}\n\n` +
         `Please practice and update your code in VS Code, push your commits to GitHub, and re-submit your repository URL at:\n` +
-        `https://cs.nextsem.online/bca/practical/day-${sub.day}\n\n` +
+        `https://cs.nextsem.onlinehttps://nextsem.online/practical/day-${sub.day}\n\n` +
         `Er. Manoj Kumar will evaluate your new submission as soon as you re-submit.\n\n` +
         `Best regards,\n` +
         `Er. Manoj Kumar\n` +
@@ -896,7 +896,7 @@ export default function DashboardClient() {
               <span>❯</span>
               <Link href="/bca" className="hover:text-[#04AA6D] transition-colors">BCA Hub</Link>
               <span>❯</span>
-              <Link href="/bca/practical" className="hover:text-[#04AA6D] transition-colors">Practical Portal</Link>
+              <Link href="https://nextsem.online/practical" className="hover:text-[#04AA6D] transition-colors">Practical Portal</Link>
               <span>❯</span>
               <span className="text-[#04AA6D] font-bold">Faculty Evaluation Studio</span>
             </nav>

@@ -37,7 +37,7 @@ export default function GoogleOneTapPrompt({ embedded = false, onComplete }: Goo
 
   // If already authenticated or dismissed
   if (user) return null;
-  if (!embedded && (dismissed || pathname?.startsWith("/bca/practical"))) return null;
+  if (!embedded && (dismissed || pathname?.startsWith("https://nextsem.online/practical"))) return null;
 
   const handleRedirectAfterLogin = (cleanEmail?: string) => {
     if (typeof window !== "undefined") {

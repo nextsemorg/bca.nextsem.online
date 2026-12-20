@@ -94,7 +94,7 @@ const semesterPhases: PhaseData[] = [
       "🏗️ BCS-051: Software Engineering (Agile, Testing, Design Patterns)",
       "🌐 BCS-052: Network Concepts and Management (TCP/IP, Routing, Security)",
       "🐘 BCS-053: Web Programming (Full Stack Web Apps, REST APIs, Security)",
-      "🖥️ BCS-054: Computer Architecture & Parallel Processing",
+      "🖥️ BCS-054: Computer Oriented Numerical Techniques (Errors, Roots, Interpolation, Integration)",
       "🧪 BCSL-056: Full Stack Web Programming Lab"
     ]
   },

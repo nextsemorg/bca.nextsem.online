@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300..900;1,300..900&family=Source+Code+Pro:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 @custom-variant dark (&:where(.dark, .dark *));
@@ -7,8 +6,13 @@
   --color-blue: #2563eb;
   --color-blue-hover: #1d4ed8;
   --color-blue-accent: #3b82f6;
-  --font-sans: 'Source Sans 3', 'Source Sans Pro', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: 'Source Code Pro', 'Consolas', 'Courier New', monospace;
+  --font-sans: var(--font-jakarta), var(--font-inter), 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-outfit), var(--font-sans);
+  letter-spacing: -0.02em;
 }
 
 /* ==========================================================================
@@ -435,4 +439,123 @@ pre code {
   white-space: pre-wrap;
   word-break: break-word;
   overflow-wrap: anywhere;
+}
+
+/* ==========================================================================
+   A5 SPIRAL-BOUND NOTEBOOK PRINT & PREVIEW SYSTEM (148mm x 210mm)
+   ========================================================================== */
+.a5-notebook-shell {
+  max-width: 210mm;
+  margin: 0 auto;
+  background: #fffdf7;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+  padding: 12mm 10mm 14mm 18mm;
+  position: relative;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 27px,
+    rgba(148, 163, 184, 0.22) 28px
+  );
+}
+
+.a5-notebook-shell::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 12mm;
+  width: 2px;
+  background: rgba(239, 68, 68, 0.45);
+  pointer-events: none;
+}
+
+.a5-notebook-shell::after {
+  content: "";
+  position: absolute;
+  top: 8mm;
+  bottom: 8mm;
+  left: 3.5mm;
+  width: 6mm;
+  background-image: radial-gradient(circle, #334155 3.2px, transparent 3.6px);
+  background-size: 6mm 12mm;
+  background-repeat: repeat-y;
+  pointer-events: none;
+}
+
+.a5-notebook-shell * {
+  color: #0f172a !important;
+  border-color: #cbd5e1 !important;
+}
+
+.a5-notebook-shell section,
+.a5-notebook-shell .rounded-2xl,
+.a5-notebook-shell .rounded-3xl,
+.a5-notebook-shell .rounded-xl {
+  background: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: none !important;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 12mm 14mm 16mm; /* Extra 16mm left gutter for spiral binding */
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print,
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+
+  main,
+  .a5-notebook-shell {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    background-image: none !important;
+  }
+
+  .a5-notebook-shell::before,
+  .a5-notebook-shell::after {
+    display: none !important;
+  }
+
+  * {
+    color: #0f172a !important;
+    background-color: transparent !important;
+    border-color: #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+
+  section,
+  .rounded-2xl,
+  .rounded-xl,
+  table,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-only {
+    display: block !important;
+  }
 }

@@ -47,7 +47,7 @@ export default function InAppAuthModal({ isOpen, onClose, defaultTab = "login" }
       const targetUrl = getNextPracticalDayUrl(completed);
       window.location.href = targetUrl;
     } catch {
-      window.location.href = "/bca/practical/day-1-html-setup-first-webpage";
+      window.location.href = "https://nextsem.online/practical/day-1-html-setup-first-webpage";
     }
   };
 

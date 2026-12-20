@@ -1,19 +1,10 @@
-import React from "react";
-import { Metadata } from "next";
-import TestStudioClient from "./TestStudioClient";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "Live Practical Coding Test Studio | BCA Portal | NextSem Academy",
-  description: "Interactive HTML & CSS live coding test studio. Type code on the left side, watch it render live on the right, and automatically advance to the next lesson upon passing all tasks.",
-  keywords: [
-    "bca practical test studio",
-    "html css coding test",
-    "interactive web development test",
-    "bca practical exercises",
-    "nextsem coding studio"
-  ]
+export const metadata = {
+  title: "Redirecting to NextSem Practical Portal...",
+  robots: { index: false, follow: true },
 };
 
-export default function TestStudioPage() {
-  return <TestStudioClient />;
+export default function BcaPracticalTestStudioRedirectPage() {
+  redirect("https://nextsem.online/practical");
 }

@@ -2,32 +2,32 @@ import type { Metadata } from 'next';
 import HomeClient from './HomeClient';
 
 export const metadata: Metadata = {
-  title: "CS Guide by NextSem | University Computer Science (BCA & MCA)",
-  description: "Universal Computer Science curriculum, textbook notes, and interactive practical simulators for BCA & MCA students by Er. Manoj Kumar.",
+  title: "IGNOU BCA Theoretical Study Hub | Notes, Syllabus, PYQs & Solved Assignments | NextSem",
+  description: "Free IGNOU BCA theoretical study portal (BCA_NEW 2024 & BCA-2022) by Er. Manoj Kumar: semester-wise textbook PDFs, interactive unit notes, solved assignments, and exam revision kits.",
   keywords: [
-    "cs guide by nextsem",
-    "university computer science",
+    "ignou bca study hub",
+    "bca.nextsem.online",
     "bca curriculum",
-    "mca curriculum",
-    "bca notes",
-    "mca notes",
-    "bca practical labs",
-    "computer science courses",
-    "web development practicals",
-    "nextsem computer science"
+    "bca_new 2024 syllabus",
+    "bca-2022 notes",
+    "ignou bca solved assignments",
+    "ignou bca pyq",
+    "bcs-011 notes",
+    "bcs-012 workbooks",
+    "nextsem bca"
   ],
   alternates: { canonical: "https://bca.nextsem.online" },
   openGraph: {
-    title: "CS Guide by NextSem | University Computer Science (BCA & MCA)",
-    description: "Free university computer science study materials, syllabi, interactive units, MCQs, and lab simulators.",
+    title: "IGNOU BCA Theoretical Study Hub | NextSem Academy",
+    description: "Free IGNOU BCA study materials, syllabi, interactive unit notes, solved assignments, and PYQ revision kits.",
     url: "https://bca.nextsem.online",
-    siteName: "CS Guide by NextSem",
+    siteName: "BCA by NextSem",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CS Guide by NextSem | University Computer Science (BCA & MCA)",
-    description: "University computer science curriculum, syllabi, lab simulators, and interactive notes.",
+    title: "IGNOU BCA Theoretical Study Hub | NextSem Academy",
+    description: "IGNOU BCA curriculum, syllabi, interactive unit notes, solved assignments, and PYQs.",
   },
 };
 
@@ -62,8 +62,8 @@ export default function Home() {
       },
       {
         "@type": "Course",
-        "name": "BCA: Bachelor of Computer Applications",
-        "description": "Comprehensive 3-year undergraduate Computer Science curriculum covering Computer Basics, Programming, Data Structures, Web Development, and 3-Year Practical Lab (360 Days).",
+        "name": "BCA: Bachelor of Computer Applications (Theoretical Study Hub)",
+        "description": "Comprehensive 3-year undergraduate IGNOU BCA theoretical curriculum covering Computer Basics, Mathematics, Programming, Data Structures, Solved Assignments, and PYQs.",
         "provider": {
           "@type": "EducationalOrganization",
           "name": "NextSem Academy CS Guide",

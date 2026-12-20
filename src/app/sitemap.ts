@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import searchIndex from "../data/searchIndex.json";
 import { htmlLessons } from "../data/htmlLessonsData";
-import { PRACTICAL_LESSONS } from "../data/bcaPracticalData";
+import { COMPUTER_BASICS_LESSONS } from "../data/computerBasicsLessons";
 
 export const dynamic = "force-static";
 
@@ -95,16 +95,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.95,
   }));
 
-  // BCA Practical Learning Portal & Daily Lesson routes
-  const bcaPracticalRoutes = [
-    "/bca/practical",
-    ...PRACTICAL_LESSONS.map((l) => `/bca/practical/${l.slug}`),
+  const computerBasicsRoutes = [
+    "/computer-basics",
+    ...COMPUTER_BASICS_LESSONS.map((l) => `/computer-basics/${l.slug}`),
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: "weekly" as const,
-    priority: 0.98,
+    priority: 0.95,
   }));
 
-  return [...baseRoutes, ...bcaSubjectRoutes, ...bcaPracticalRoutes, ...algorithmRoutes, ...courseRoutes, ...htmlLessonRoutes];
+  return [...baseRoutes, ...bcaSubjectRoutes, ...computerBasicsRoutes, ...algorithmRoutes, ...courseRoutes, ...htmlLessonRoutes];
 }
